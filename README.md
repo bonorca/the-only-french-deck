@@ -17,7 +17,7 @@
 
 ### 词汇
 
-1. **收词**：合并以下三个来源，去重后约 7800 个词
+1. **收词**：合并以下四个来源，去重后约 7800 个词
    - Wiktionary 的 [OpenSubtitles Top 20K](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/French/OpenSubtitles_Top_20K) 法语词频表：把变位、阴阳性、单复数等形式归并为原形后，按词频取前 5000 个
    - CLE 教材中 A1–B2 的单词
    - [FLELex](https://cental.uclouvain.be/cefrlex/flelex/) 分级词表中 A1–B1 的全部词，以及 B2 的常见词
