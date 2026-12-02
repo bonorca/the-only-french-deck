@@ -5,7 +5,6 @@ abandonner	abandonner	/abɑ̃dɔne/	CECR::B1 v
 abasourdi	abasourdi	/abazuʁdi/	adj CECR::C1
 abattre	abattre	/abatʁ/	CECR::B2 v
 abattu	abattu	/abaty/	adj CECR::B2
-abdomen	l'abdomen	/abdɔmɛn/	CECR::B2 n
 abeille	l'abeille	/abɛj/	CECR::B1 n
 aberrant	aberrant	/abɛʁɑ̃/	adj CECR::C1
 abominable	abominable	/abɔminabl/	adj CECR::C1
@@ -35,6 +34,7 @@ accablé	accablé	/akable/	adj CECR::C1
 accent	l'accent	/aksɑ̃/	CECR::A2 n
 accentuer	accentuer	/aksɑ̃tɥe/	CECR::B2 v
 acceptable	acceptable	/aksɛptabl/	adj CECR::B1
+acceptation	l'acceptation	/aksɛptasjɔ̃/	CECR::B2 n
 accepter	accepter	/aksɛpte/	CECR::A2 v
 accessible	accessible	/aksɛsibl/	adj CECR::B1
 accessoire	accessoire	/aksɛswaʁ/	adj CECR::B1 n
@@ -84,6 +84,7 @@ actuellement	actuellement	/aktɥɛlmɑ̃/	adv CECR::A2
 adaptation	l'adaptation	/adaptasjɔ̃/	CECR::B1 n
 adapter	adapter	/adapte/	CECR::B1 v
 addition	l'addition	/adisjɔ̃/	CECR::A1 n
+additionnel	additionnel	/adisjɔnɛl/	adj CECR::B2
 additionner	additionner	/adisjɔne/	CECR::B1 v
 adepte	l'adepte	/adɛpt/	CECR::B2 n
 adhésif	adhésif	/adezif/	adj CECR::B2 n
@@ -148,8 +149,6 @@ agitation	l'agitation	/aʒitasjɔ̃/	CECR::B2 n
 agiter	agiter	/aʒite/	CECR::B2 v
 agité	agité	/aʒite/	adj CECR::B1
 agneau	l'agneau	/aɲo/	CECR::B1 n
-agrafe	l'agrafe	/aɡʁaf/	CECR::B2 n
-agrafer	agrafer	/aɡʁafe/	CECR::B2 v
 agrafeuse	l'agrafeuse	/aɡʁaføz/	CECR::B1 n
 agrandir	agrandir	/aɡʁɑ̃diʁ/	CECR::B1 v
 agrandissement	l'agrandissement	/aɡʁɑ̃dismɑ̃/	CECR::B2 n
@@ -183,6 +182,7 @@ aise	aise	/ɛz/	CECR::B1 loc n
 aisé	aisé	/ɛze/	adj CECR::B2
 aisément	aisément	/ezemɑ̃/	adv CECR::B2
 ajouter	ajouter	/aʒute/	CECR::A2 v
+ajustement	l'ajustement	/aʒystəmɑ̃/	CECR::B2 n
 ajuster	ajuster	/aʒyste/	CECR::B1 v
 alarme	l'alarme	/alaʁm/	CECR::B1 n
 album	l'album	/albɔm/	CECR::A2 n
@@ -222,7 +222,6 @@ allée	l'allée	/ale/	CECR::B1 n
 allô	allô	/alo/	CECR::A1 int
 alors	alors	/alɔʁ/	adv CECR::A1
 alphabet	l'alphabet	/alfabɛ/	CECR::A1 n
-alpin	alpin	/alpɛ̃/	adj CECR::B2
 alpinisme	l'alpinisme	/alpinism/	CECR::B1 n
 alpiniste	l'alpiniste	/alpinist/	CECR::B1 n
 alternatif	alternatif	/altɛʁnatif/	adj CECR::B2 n
@@ -270,6 +269,7 @@ américain	américain	/ameʁikɛ̃/	adj CECR::A1 n
 an	l'an	/ɑ̃/	CECR::A1 n
 analyse	l'analyse	/analiz/	CECR::B1 n
 analyser	analyser	/analize/	CECR::B1 v
+analyste	l'analyste	/analist/	CECR::B2 n
 ananas	l'ananas	/ananas/	CECR::A2 n
 anarchie	l'anarchie	/anaʁʃi/	CECR::B2 n
 ancien	ancien	/ɑ̃sjɛ̃/	adj CECR::A2
@@ -301,7 +301,6 @@ année	l'année	/ane/	CECR::A1 n
 anomalie	l'anomalie	/anɔmali/	CECR::B2 n
 anonymat	l'anonymat	/anɔnima/	CECR::B2 n
 anonyme	anonyme	/anɔnim/	adj CECR::B1
-anorak	l'anorak	/anɔʁak/	CECR::B1 n
 anormal	anormal	/anɔʁmal/	adj CECR::B1
 antenne	l'antenne	/ɑ̃tɛn/	CECR::B1 n
 anti-inflammatoire	l'anti-inflammatoire	/ɑ̃tiɛ̃flamatwaʁ/	CECR::B2 n
@@ -366,13 +365,10 @@ après-midi	l'après-midi	/apʁɛmidi/	CECR::A1 n
 après-vente	après-vente	/apʁɛvɑ̃t/	CECR::B1 loc
 apte	apte	/apt/	adj CECR::B2
 aptitude	l'aptitude	/aptityd/	CECR::B2 n
-apéritif	l'apéritif	/apeʁitif/	CECR::A2 n
-aquarelle	l'aquarelle	/akwaʁɛl/	CECR::B2 n
 aquarium	l'aquarium	/akwaʁjɔm/	CECR::A2 n
 arabe	arabe	/aʁab/	adj CECR::A2 n
 arbitre	l'arbitre	/aʁbitʁ/	CECR::B1 n
 arbitrer	arbitrer	/aʁbitʁe/	CECR::B2 v
-arborer	arborer	/aʁbɔʁe/	CECR::C1 v
 arbre	l'arbre	/aʁbʁ/	CECR::A1 n
 arc-en-ciel	l'arc-en-ciel	/aʁkɑ̃sjɛl/	CECR::A2 n
 archipel	l'archipel	/aʁʃipɛl/	CECR::B2 n
@@ -383,7 +379,6 @@ archéologique	archéologique	/aʁkeɔlɔʒik/	adj CECR::B2
 archéologue	l'archéologue	/aʁkeɔlɔɡ/	CECR::B1 n
 ardent	ardent	/aʁdɑ̃/	adj CECR::C1
 argent	l'argent	/aʁʒɑ̃/	CECR::A1 n
-argenté	argenté	/aʁʒɑ̃te/	adj CECR::B2
 argument	l'argument	/aʁɡymɑ̃/	CECR::B1 n
 arme	l'arme	/aʁm/	CECR::B1 n
 armement	l'armement	/aʁməmɑ̃/	CECR::C1 n
@@ -396,6 +391,7 @@ arranger	arranger	/aʁɑ̃ʒe/	CECR::B1 v
 arrestation	l'arrestation	/aʁɛstasjɔ̃/	CECR::B2 n
 arrhes	les arrhes	/aʁ/	CECR::B2 n
 arriver	arriver	/aʁive/	CECR::A1 v
+arrivée	l'arrivée	/aʁive/	CECR::A2 n
 arrière	arrière	/aʁjɛʁ/	adj CECR::A2 n
 arrogance	l'arrogance	/aʁɔɡɑ̃s/	CECR::B2 n
 arrogant	arrogant	/aʁɔɡɑ̃/	adj CECR::B1
@@ -426,7 +422,6 @@ aspect	l'aspect	/aspɛ/	CECR::B1 n
 aspirateur	l'aspirateur	/aspiʁatœʁ/	CECR::A2 n
 aspiration	l'aspiration	/aspiʁasjɔ̃/	CECR::B2 n
 aspirer	aspirer	/aspiʁe/	CECR::B2 v
-assaisonner	assaisonner	/asɛzɔne/	CECR::B2 v
 assassin	l'assassin	/asasɛ̃/	CECR::B1 n
 assassinat	l'assassinat	/asasina/	CECR::B2 n
 assassiner	assassiner	/asasine/	CECR::B2 v
@@ -459,7 +454,6 @@ athlétisme	l'athlétisme	/atletism/	CECR::A2 n
 athée	athée	/ate/	adj CECR::B2 n
 atlantique	atlantique	/atlɑ̃tik/	adj CECR::B1
 atmosphère	l'atmosphère	/atmɔsfɛʁ/	CECR::B1 n
-atomique	atomique	/atɔmik/	adj CECR::B2
 atout	l'atout	/atu/	CECR::B2 n
 atroce	atroce	/atʁɔs/	adj CECR::B2
 atrocité	l'atrocité	/atʁɔsite/	CECR::C1 n
@@ -493,7 +487,8 @@ attribuer	attribuer	/atʁibɥe/	CECR::B2 v
 attrister	attrister	/atʁiste/	CECR::B2 v
 atténuer	atténuer	/atenɥe/	CECR::B2 v
 au dépourvu	au dépourvu	/o depuʁvy/	CECR::C1 loc
-au ralenti	au ralenti	/o ʁalɑ̃ti/	adv CECR::B2
+au moyen de	au moyen de	/o mwajɛ̃ də/	CECR::B1 prep
+au prix de	au prix de	/o pʁi də/	CECR::B2 prep
 au revoir	au revoir	/o ʁəvwaʁ/	CECR::A1 int
 au-delà de	au-delà de	/o dəla də/	CECR::B2 prep
 au-dessous	au-dessous	/odsu/	adv CECR::A2
@@ -529,7 +524,6 @@ automatiquement	automatiquement	/otɔmatikmɑ̃/	adv CECR::B1
 automne	l'automne	/otɔn/	CECR::A1 n
 automobile	automobile	/otɔmɔbil/	adj CECR::B1 n
 automobiliste	l'automobiliste	/otɔmɔbilist/	CECR::B1 n
-autoradio	l'autoradio	/otoʁadjo/	CECR::B1 n
 autorisation	l'autorisation	/otɔʁizasjɔ̃/	CECR::B1 n
 autoriser	autoriser	/otɔʁize/	CECR::B1 v
 autoritaire	autoritaire	/otɔʁitɛʁ/	adj CECR::B1
@@ -540,6 +534,7 @@ autre	autre	/otʁ/	adj CECR::A1 pro
 autrefois	autrefois	/otʁəfwa/	adv CECR::B1
 autrement	autrement	/otʁəmɑ̃/	adv CECR::B1
 autrui	autrui	/otʁɥi/	CECR::B2 pro
+aux dépens de	aux dépens de	/o depɑ̃ də/	CECR::B2 prep
 auxiliaire	auxiliaire	/oksiljɛʁ/	adj CECR::B2 n
 avalanche	l'avalanche	/avalɑ̃ʃ/	CECR::B2 n
 avaler	avaler	/avale/	CECR::B1 v
@@ -550,9 +545,9 @@ avancé	avancé	/avɑ̃se/	adj CECR::B1
 avancée	l'avancée	/avɑ̃se/	CECR::B2 n
 avant	avant	/avɑ̃/	adv CECR::A1 prep
 avant que	avant que	/avɑ̃ kə/	CECR::B1 conj
-avant-bras	l'avant-bras	/avɑ̃bʁa/	CECR::B2 n
 avant-garde	l'avant-garde	/avɑ̃ɡaʁd/	CECR::B2 n
 avantage	l'avantage	/avɑ̃taʒ/	CECR::A2 n
+avantageux	avantageux	/avɑ̃taʒø/	adj CECR::B1
 avare	avare	/avaʁ/	adj CECR::B2
 avec	avec	/avɛk/	CECR::A1 prep
 avenir	l'avenir	/avniʁ/	CECR::A2 n
@@ -580,7 +575,6 @@ avènement	l'avènement	/avɛnmɑ̃/	CECR::C1 n
 axe	l'axe	/aks/	CECR::B2 n
 aérer	aérer	/aeʁe/	CECR::B1 v
 aérien	aérien	/aeʁjɛ̃/	adj CECR::B1
-aérobic	l'aérobic	/aeʁɔbik/	CECR::B1 n
 aérogare	l'aérogare	/aeʁɔɡaʁ/	CECR::B2 n
 aéroport	l'aéroport	/aeʁɔpɔʁ/	CECR::A1 n
 aîné	aîné	/ɛne/	adj CECR::B1 n
@@ -625,9 +619,7 @@ bandé	bandé	/bɑ̃de/	adj CECR::B2
 banlieue	la banlieue	/bɑ̃ljø/	CECR::A2 n
 banque	la banque	/bɑ̃k/	CECR::A1 n
 banquet	le banquet	/bɑ̃kɛ/	CECR::B2 n
-banquette	la banquette	/bɑ̃kɛt/	CECR::B2 n
 banquier	banquier	/bɑ̃kje/	CECR::B1 n
-baptiser	baptiser	/batize/	CECR::B2 v
 bar	le bar	/baʁ/	CECR::A1 n
 baraque	la baraque	/baʁak/	CECR::B2 n
 barbare	barbare	/baʁbaʁ/	adj CECR::B2
@@ -635,7 +627,6 @@ barbarie	la barbarie	/baʁbaʁi/	CECR::C1 n
 barbe	la barbe	/baʁb/	CECR::A2 n
 barbecue	le barbecue	/baʁbəkju/	CECR::A2 n
 barbu	barbu	/baʁby/	adj CECR::B1
-barquette	la barquette	/baʁkɛt/	CECR::B2 n
 barrage	le barrage	/baʁaʒ/	CECR::B2 n
 barre	la barre	/baʁ/	CECR::B1 n
 barreau	le barreau	/baʁo/	CECR::C1 n
@@ -673,13 +664,10 @@ belle-fille	la belle-fille	/bɛlfij/	CECR::B1 n
 belle-mère	la belle-mère	/bɛlmɛʁ/	CECR::A2 n
 belle-sœur	la belle-sœur	/bɛlsœʁ/	CECR::A2 n
 ben	ben	/bɛ̃/	CECR::A2 int
-bercer	bercer	/bɛʁse/	CECR::B2 v
 berge	la berge	/bɛʁʒ/	CECR::B2 n
 berger	berger	/bɛʁʒe/	CECR::B1 n
-bermuda	le bermuda	/bɛʁmyda/	CECR::B1 n
 besoin	le besoin	/bəzwɛ̃/	CECR::A1 n
 beurre	le beurre	/bœʁ/	CECR::A1 n
-beurré	beurré	/bœʁe/	adj CECR::B2
 biais	le biais	/bjɛ/	CECR::B2 n
 biberon	le biberon	/bibʁɔ̃/	CECR::B1 n
 bible	la bible	/bibl/	CECR::B2 n
@@ -699,13 +687,10 @@ bijou	le bijou	/biʒu/	CECR::A2 n
 bikini	le bikini	/bikini/	CECR::A2 n
 bilan	le bilan	/bilɑ̃/	CECR::B1 n
 billard	le billard	/bijaʁ/	CECR::B1 n
-bille	la bille	/bij/	CECR::B1 n
 billet	le billet	/bijɛ/	CECR::A1 n
-biographe	le / la biographe	/bjɔɡʁaf/	CECR::C1 n
 biographie	la biographie	/bjɔɡʁafi/	CECR::B1 n
 biologie	la biologie	/bjɔlɔʒi/	CECR::B1 n
 biologique	biologique	/bjɔlɔʒik/	adj CECR::B1
-bis	bis	/bis/	adv CECR::A2 int
 biscuit	le biscuit	/biskɥi/	CECR::A2 n
 bise	la bise	/biz/	CECR::A1 n
 bisou	le bisou	/bizu/	CECR::A2 n
@@ -735,7 +720,6 @@ bof	bof	/bɔf/	CECR::A2 int
 boire	boire	/bwaʁ/	CECR::A1 v
 bois	le bois	/bwa/	CECR::A2 n
 boisson	la boisson	/bwasɔ̃/	CECR::A1 n
-boiter	boiter	/bwate/	CECR::B2 v
 boiteux	boiteux	/bwatø/	adj CECR::C1
 bol	le bol	/bɔl/	CECR::A2 n
 bombardement	le bombardement	/bɔ̃baʁdəmɑ̃/	CECR::B2 n
@@ -748,7 +732,6 @@ bondir	bondir	/bɔ̃diʁ/	CECR::B2 v
 bonheur	le bonheur	/bɔnœʁ/	CECR::A2 n
 bonhomme	le bonhomme	/bɔnɔm/	CECR::B1 n
 bonjour	bonjour	/bɔ̃ʒuʁ/	CECR::A1 int
-bonnet	le bonnet	/bɔnɛ/	CECR::A2 n
 bonsoir	bonsoir	/bɔ̃swaʁ/	CECR::A1 int
 bonté	la bonté	/bɔ̃te/	CECR::B1 n
 bord	le bord	/bɔʁ/	CECR::A2 n
@@ -764,14 +747,11 @@ boucher	boucher	/buʃe/	CECR::A2 n v
 boucherie	la boucherie	/buʃʁi/	CECR::A2 n
 bouchon	le bouchon	/buʃɔ̃/	CECR::B1 n
 bouché	bouché	/buʃe/	adj CECR::B1
-bouchée	la bouchée	/buʃe/	CECR::B2 n
 boucle	la boucle	/bukl/	CECR::B1 n
 boucler	boucler	/bukle/	CECR::B2 v
-bouclier	le bouclier	/buklije/	CECR::B2 n
 bouclé	bouclé	/bukle/	adj CECR::A2
 boue	la boue	/bu/	CECR::B1 n
 bouffer	bouffer	/bufe/	CECR::B2 v
-bouffi	bouffi	/bufi/	adj CECR::C1
 bouffée	la bouffée	/bufe/	CECR::B2 n
 bouger	bouger	/buʒe/	CECR::A2 v
 bougie	la bougie	/buʒi/	CECR::A2 n
@@ -792,10 +772,8 @@ bouquet	le bouquet	/bukɛ/	CECR::A2 n
 bouquin	le bouquin	/bukɛ̃/	CECR::A2 n
 bourgeois	bourgeois	/buʁʒwa/	adj CECR::B2 n
 bourgeoisie	la bourgeoisie	/buʁʒwazi/	CECR::B2 n
-bourreau	le bourreau	/buʁo/	CECR::B2 n
 bourrer	bourrer	/buʁe/	CECR::B2 v
 bourse	la bourse	/buʁs/	CECR::B1 n
-boursier	boursier	/buʁsje/	adj CECR::B2 n
 bousculer	bousculer	/buskyle/	CECR::B2 v
 bout	le bout	/bu/	CECR::A2 n
 bouteille	la bouteille	/butɛj/	CECR::A1 n
@@ -820,7 +798,6 @@ brevet	le brevet	/bʁəvɛ/	CECR::B1 n
 bricolage	le bricolage	/bʁikɔlaʒ/	CECR::B1 n
 bricoler	bricoler	/bʁikɔle/	CECR::B1 v
 bricoleur	bricoleur	/bʁikɔlœʁ/	CECR::B2 n
-brigade	la brigade	/bʁiɡad/	CECR::B2 n
 brillant	brillant	/bʁijɑ̃/	adj CECR::B1
 briller	briller	/bʁije/	CECR::B1 v
 brin	le brin	/bʁɛ̃/	CECR::B2 n
@@ -831,7 +808,6 @@ brise	la brise	/bʁiz/	CECR::B2 n
 briser	briser	/bʁize/	CECR::B1 v
 britannique	britannique	/bʁitanik/	adj CECR::A2 n
 brièvement	brièvement	/bʁijɛvmɑ̃/	adv CECR::B2
-brochette	la brochette	/bʁɔʃɛt/	CECR::A2 n
 brochure	la brochure	/bʁɔʃyʁ/	CECR::A2 n
 bronchite	la bronchite	/bʁɔ̃ʃit/	CECR::B1 n
 bronze	le bronze	/bʁɔ̃z/	CECR::B1 n
@@ -882,6 +858,7 @@ bégaiement	le bégaiement	/beɡɛmɑ̃/	CECR::C1 n
 bégayer	bégayer	/beɡɛje/	CECR::C1 v
 bénéfice	le bénéfice	/benefis/	CECR::B2 n
 bénéficier	bénéficier	/benefisje/	CECR::B1 v
+bénéfique	bénéfique	/benefik/	adj CECR::B1
 bénévolat	le bénévolat	/benevɔla/	CECR::B1 n
 bénévole	bénévole	/benevɔl/	adj CECR::B1 n
 béquille	la béquille	/bekij/	CECR::B2 n
@@ -889,11 +866,9 @@ béton	le béton	/betɔ̃/	CECR::B2 n
 bête	bête	/bɛt/	adj CECR::A2 n
 bêtement	bêtement	/bɛtmɑ̃/	adv CECR::B2
 bêtise	la bêtise	/bɛtiz/	CECR::B1 n
-bûche	la bûche	/byʃ/	CECR::B2 n
 bœuf	le bœuf	/bœf/	CECR::A2 n
 c'est-à-dire	c'est-à-dire	/sɛtadiʁ/	CECR::A2 conj
 cabane	la cabane	/kaban/	CECR::B1 n
-cabaret	le cabaret	/kabaʁɛ/	CECR::B2 n
 cabine	la cabine	/kabin/	CECR::A2 n
 cabinet	le cabinet	/kabinɛ/	CECR::B1 n
 cacahuète	la cacahuète	/kakawɛt/	CECR::A2 n
@@ -908,7 +883,6 @@ cadeau	le cadeau	/kado/	CECR::A1 n
 cadence	la cadence	/kadɑ̃s/	CECR::B2 n
 cadet	cadet	/kadɛ/	adj CECR::B2 n
 cadre	le cadre	/kadʁ/	CECR::B1 n
-cadrer	cadrer	/kadʁe/	CECR::B2 v
 cafard	le cafard	/kafaʁ/	CECR::B2 n
 cafetière	la cafetière	/kaftjɛʁ/	CECR::A2 n
 café	le café	/kafe/	CECR::A1 n
@@ -920,10 +894,8 @@ caisse	la caisse	/kɛs/	CECR::A2 n
 caissier	caissier	/kɛsje/	CECR::A2 n
 calcul	le calcul	/kalkyl/	CECR::B1 n
 calculer	calculer	/kalkyle/	CECR::A2 v
-calculette	la calculette	/kalkylɛt/	CECR::B1 n
 calendrier	le calendrier	/kalɑ̃dʁije/	CECR::A2 n
 caler	caler	/kale/	CECR::B2 v
-caleçon	le caleçon	/kalsɔ̃/	CECR::B1 n
 calme	calme	/kalm/	adj CECR::A2 n
 calmement	calmement	/kalməmɑ̃/	adv CECR::B1
 calmer	calmer	/kalme/	CECR::A2 v
@@ -975,12 +947,10 @@ capuche	la capuche	/kapyʃ/	CECR::B1 n
 car	car	/kaʁ/	CECR::A2 conj
 caractère	le caractère	/kaʁaktɛʁ/	CECR::A2 n
 caractéristique	caractéristique	/kaʁakteʁistik/	adj CECR::B1 n
-carafe	la carafe	/kaʁaf/	CECR::B1 n
 caravane	la caravane	/kaʁavan/	CECR::B1 n
 carbone	le carbone	/kaʁbɔn/	CECR::B1 n
 carburant	le carburant	/kaʁbyʁɑ̃/	CECR::B1 n
 cardiaque	cardiaque	/kaʁdjak/	adj CECR::B1
-cardinal	cardinal	/kaʁdinal/	adj CECR::B2 n
 caresse	la caresse	/kaʁɛs/	CECR::B2 n
 caresser	caresser	/kaʁɛse/	CECR::B2 v
 carie	la carie	/kaʁi/	CECR::B1 n
@@ -988,18 +958,15 @@ carnet	le carnet	/kaʁnɛ/	CECR::A2 n
 carotte	la carotte	/kaʁɔt/	CECR::A1 n
 carreau	le carreau	/kaʁo/	CECR::B2 n
 carrefour	le carrefour	/kaʁfuʁ/	CECR::A2 n
-carrelage	le carrelage	/kaʁlaʒ/	CECR::B2 n
 carrière	la carrière	/kaʁjɛʁ/	CECR::B1 n
 carré	carré	/kaʁe/	adj CECR::A2 n
 carrément	carrément	/kaʁemɑ̃/	adv CECR::B2
 cartable	le cartable	/kaʁtabl/	CECR::A2 n
 carte	la carte	/kaʁt/	CECR::A1 n
 carton	le carton	/kaʁtɔ̃/	CECR::B1 n
-cartouche	la cartouche	/kaʁtuʃ/	CECR::B2 n
 cas	le cas	/ka/	CECR::A2 n
 cascade	la cascade	/kaskad/	CECR::B1 n
 case	la case	/kaz/	CECR::A2 n
-caserne	la caserne	/kazɛʁn/	CECR::B2 n
 casier	le casier	/kazje/	CECR::B2 n
 casino	le casino	/kazino/	CECR::B1 n
 casque	le casque	/kask/	CECR::A2 n
@@ -1007,11 +974,11 @@ casquette	la casquette	/kaskɛt/	CECR::A2 n
 cassant	cassant	/kasɑ̃/	adj CECR::C1
 casser	casser	/kase/	CECR::A2 v
 casserole	la casserole	/kasʁɔl/	CECR::B1 n
-cassette	la cassette	/kasɛt/	CECR::B1 n
 cassé	cassé	/kase/	adj CECR::A2
 cataclysme	le cataclysme	/kataklism/	CECR::C1 n
 catalogue	le catalogue	/katalɔɡ/	CECR::A2 n
 catastrophe	la catastrophe	/katastʁɔf/	CECR::B1 n
+catastrophique	catastrophique	/katastʁɔfik/	adj CECR::B1
 catholique	catholique	/katɔlik/	adj CECR::B1 n
 cathédrale	la cathédrale	/katedʁal/	CECR::A2 n
 catégorie	la catégorie	/kateɡɔʁi/	CECR::B1 n
@@ -1020,7 +987,6 @@ cauchemar	le cauchemar	/kɔʃmaʁ/	CECR::B1 n
 cause	la cause	/koz/	CECR::A2 n
 causer	causer	/koze/	CECR::B1 v
 caution	la caution	/kosjɔ̃/	CECR::B1 n
-cavalier	cavalier	/kavalje/	CECR::B2 n
 cave	la cave	/kav/	CECR::A2 n
 ce	ce	/sə/	CECR::A1 det pro
 ceci	ceci	/səsi/	CECR::A2 pro
@@ -1030,7 +996,6 @@ cellulaire	cellulaire	/sɛlylɛʁ/	adj CECR::B1 n
 cellule	la cellule	/sɛlyl/	CECR::B2 n
 celui	celui	/səlɥi/	CECR::A2 pro
 cendre	la cendre	/sɑ̃dʁ/	CECR::B2 n
-cendrier	le cendrier	/sɑ̃dʁije/	CECR::B1 n
 censure	la censure	/sɑ̃syʁ/	CECR::B2 n
 censé	censé	/sɑ̃se/	adj CECR::B1
 cent	cent	/sɑ̃/	CECR::A1 num
@@ -1044,7 +1009,6 @@ cependant	cependant	/səpɑ̃dɑ̃/	CECR::B1 conj
 cercle	le cercle	/sɛʁkl/	CECR::B1 n
 cerf	le cerf	/sɛʁ/	CECR::B2 n
 cerise	la cerise	/səʁiz/	CECR::A2 n
-cerne	le cerne	/sɛʁn/	CECR::B2 n
 cerner	cerner	/sɛʁne/	CECR::B2 v
 cerné	cerné	/sɛʁne/	adj CECR::C1
 certain	certain	/sɛʁtɛ̃/	adj CECR::A2 pro
@@ -1092,7 +1056,6 @@ chapitre	le chapitre	/ʃapitʁ/	CECR::B1 n
 chaque	chaque	/ʃak/	CECR::A1 det
 char	le char	/ʃaʁ/	CECR::B2 n
 charbon	le charbon	/ʃaʁbɔ̃/	CECR::B1 n
-charcuterie	la charcuterie	/ʃaʁkytʁi/	CECR::A2 n
 charge	la charge	/ʃaʁʒ/	CECR::B1 n
 chargement	le chargement	/ʃaʁʒəmɑ̃/	CECR::B2 n
 charger	charger	/ʃaʁʒe/	CECR::B1 v
@@ -1177,6 +1140,7 @@ chômage	le chômage	/ʃomaʒ/	CECR::A2 n
 chômeur	chômeur	/ʃomœʁ/	CECR::B1 n
 chœur	le chœur	/kœʁ/	CECR::B2 n
 cible	la cible	/sibl/	CECR::B1 n
+cibler	cibler	/sible/	CECR::B2 v
 cicatrice	la cicatrice	/sikatʁis/	CECR::B2 n
 cicatriser	cicatriser	/sikatʁize/	CECR::C1 v
 cidre	le cidre	/sidʁ/	CECR::A2 n
@@ -1228,7 +1192,6 @@ clavier	le clavier	/klavje/	CECR::A2 n
 cliché	le cliché	/kliʃe/	CECR::B2 n
 client	client	/klijɑ̃/	CECR::A1 n
 clientèle	la clientèle	/klijɑ̃tɛl/	CECR::B1 n
-cligner	cligner	/kliɲe/	CECR::B2 v
 clignotant	clignotant	/kliɲɔtɑ̃/	adj CECR::B1 n
 clignoter	clignoter	/kliɲɔte/	CECR::B2 v
 climat	le climat	/klima/	CECR::B1 n
@@ -1236,10 +1199,8 @@ climatique	climatique	/klimatik/	adj CECR::B1
 clin d'œil	le clin d'œil	/klɛ̃ dœj/	CECR::B1 n
 clinique	clinique	/klinik/	adj CECR::B1 n
 cloche	la cloche	/klɔʃ/	CECR::B1 n
-clocher	clocher	/klɔʃe/	CECR::B2 n v
 clore	clore	/klɔʁ/	CECR::B2 v
 clou	le clou	/klu/	CECR::B1 n
-clouer	clouer	/klue/	CECR::B2 v
 club	le club	/klœb/	CECR::A1 n
 clé	la clé	/kle/	CECR::A1 n
 clé USB	la clé USB	/kle yɛsbe/	CECR::A2 n
@@ -1250,7 +1211,6 @@ cocaïne	la cocaïne	/kɔkain/	CECR::C1 n
 cocher	cocher	/kɔʃe/	CECR::A2 v
 cochon	le cochon	/kɔʃɔ̃/	CECR::A2 n
 cocktail	le cocktail	/kɔktɛl/	CECR::B1 n
-cocotte	la cocotte	/kɔkɔt/	CECR::B2 n
 code	le code	/kɔd/	CECR::A2 n
 coffre	le coffre	/kɔfʁ/	CECR::B1 n
 coffret	le coffret	/kɔfʁɛ/	CECR::B2 n
@@ -1268,7 +1228,6 @@ colis	le colis	/kɔli/	CECR::A2 n
 collaborateur	collaborateur	/kɔlabɔʁatœʁ/	CECR::B1 n
 collaboration	la collaboration	/kɔlabɔʁasjɔ̃/	CECR::B1 n
 collaborer	collaborer	/kɔlabɔʁe/	CECR::B1 v
-collant	collant	/kɔlɑ̃/	adj CECR::B1 n
 colle	la colle	/kɔl/	CECR::A2 n
 collecte	la collecte	/kɔlɛkt/	CECR::B2 n
 collecter	collecter	/kɔlɛkte/	CECR::B2 v
@@ -1298,10 +1257,10 @@ combattre	combattre	/kɔ̃batʁ/	CECR::B1 v
 combien	combien	/kɔ̃bjɛ̃/	adv CECR::A1
 combinaison	la combinaison	/kɔ̃binɛzɔ̃/	CECR::B2 n
 combine	la combine	/kɔ̃bin/	CECR::C1 n
+combiner	combiner	/kɔ̃bine/	CECR::B1 v
 comble	le comble	/kɔ̃bl/	CECR::C1 n
 combler	combler	/kɔ̃ble/	CECR::B2 v
 comblé	comblé	/kɔ̃ble/	adj CECR::C1
-combustible	le combustible	/kɔ̃bystibl/	CECR::B2 n
 comique	comique	/kɔmik/	adj CECR::B1
 comité	le comité	/kɔmite/	CECR::B2 n
 commande	la commande	/kɔmɑ̃d/	CECR::A2 n
@@ -1321,7 +1280,6 @@ commettre	commettre	/kɔmɛtʁ/	CECR::B1 v
 commissaire	le / la commissaire	/kɔmisɛʁ/	CECR::B1 n
 commissariat	le commissariat	/kɔmisaʁja/	CECR::A2 n
 commission	la commission	/kɔmisjɔ̃/	CECR::B2 n
-commode	commode	/kɔmɔd/	adj CECR::B2 n
 commotion	la commotion	/kɔmɔsjɔ̃/	CECR::C1 n
 commun	commun	/kɔmœ̃/	adj CECR::B1
 communal	communal	/kɔmynal/	adj CECR::B2
@@ -1348,6 +1306,7 @@ compensation	la compensation	/kɔ̃pɑ̃sasjɔ̃/	CECR::B2 n
 compenser	compenser	/kɔ̃pɑ̃se/	CECR::B2 v
 complet	complet	/kɔ̃plɛ/	adj CECR::A1
 complexe	complexe	/kɔ̃plɛks/	adj CECR::B1 n
+complexité	la complexité	/kɔ̃plɛksite/	CECR::B2 n
 complication	la complication	/kɔ̃plikasjɔ̃/	CECR::B2 n
 complice	complice	/kɔ̃plis/	adj CECR::B2 n
 complicité	la complicité	/kɔ̃plisite/	CECR::B2 n
@@ -1356,13 +1315,14 @@ compliquer	compliquer	/kɔ̃plike/	CECR::B1 v
 compliqué	compliqué	/kɔ̃plike/	adj CECR::A2
 complot	le complot	/kɔ̃plo/	CECR::B2 n
 complètement	complètement	/kɔ̃plɛtmɑ̃/	adv CECR::A2
+complément	le complément	/kɔ̃plemɑ̃/	CECR::B1 n
+complémentaire	complémentaire	/kɔ̃plemɑ̃tɛʁ/	adj CECR::B1
 compléter	compléter	/kɔ̃plete/	CECR::A2 v
 comportement	le comportement	/kɔ̃pɔʁtəmɑ̃/	CECR::B1 n
 comporter	comporter	/kɔ̃pɔʁte/	CECR::B1 v
 composer	composer	/kɔ̃poze/	CECR::A2 v
 compositeur	compositeur	/kɔ̃pozitœʁ/	CECR::B1 n
 composition	la composition	/kɔ̃pozisjɔ̃/	CECR::B2 n
-composter	composter	/kɔ̃pɔste/	CECR::B2 v
 comprendre	comprendre	/kɔ̃pʁɑ̃dʁ/	CECR::A1 v
 comprimé	le comprimé	/kɔ̃pʁime/	CECR::B1 n
 compris	compris	/kɔ̃pʁi/	adj CECR::A2
@@ -1489,6 +1449,7 @@ contact	le contact	/kɔ̃takt/	CECR::A2 n
 contacter	contacter	/kɔ̃takte/	CECR::A2 v
 contagieux	contagieux	/kɔ̃taʒjø/	adj CECR::B1
 contamination	la contamination	/kɔ̃taminasjɔ̃/	CECR::B2 n
+contaminer	contaminer	/kɔ̃tamine/	CECR::B2 v
 conte	le conte	/kɔ̃t/	CECR::A2 n
 contempler	contempler	/kɔ̃tɑ̃ple/	CECR::B2 v
 contemporain	contemporain	/kɔ̃tɑ̃pɔʁɛ̃/	adj CECR::B1
@@ -1506,11 +1467,13 @@ continent	le continent	/kɔ̃tinɑ̃/	CECR::A2 n
 continental	continental	/kɔ̃tinɑ̃tal/	adj CECR::B2
 continu	continu	/kɔ̃tiny/	adj CECR::B1
 continuel	continuel	/kɔ̃tinɥɛl/	adj CECR::B2
+continuellement	continuellement	/kɔ̃tinɥɛlmɑ̃/	adv CECR::B2
 continuer	continuer	/kɔ̃tinɥe/	CECR::A1 v
 continuité	la continuité	/kɔ̃tinɥite/	CECR::C1 n
 contourner	contourner	/kɔ̃tuʁne/	CECR::B2 v
 contracter	contracter	/kɔ̃tʁakte/	CECR::B2 v
 contradiction	la contradiction	/kɔ̃tʁadiksjɔ̃/	CECR::B2 n
+contradictoire	contradictoire	/kɔ̃tʁadiktwaʁ/	adj CECR::B2
 contraindre	contraindre	/kɔ̃tʁɛ̃dʁ/	CECR::B2 v
 contrainte	la contrainte	/kɔ̃tʁɛ̃t/	CECR::B2 n
 contraire	contraire	/kɔ̃tʁɛʁ/	adj CECR::B1 n
@@ -1564,8 +1527,6 @@ corde	la corde	/kɔʁd/	CECR::B1 n
 cordial	cordial	/kɔʁdjal/	adj CECR::B2
 cordialement	cordialement	/kɔʁdjalmɑ̃/	adv CECR::B1
 cordialité	la cordialité	/kɔʁdjalite/	CECR::C1 n
-cordon	le cordon	/kɔʁdɔ̃/	CECR::B2 n
-cordon-bleu	le cordon-bleu	/kɔʁdɔ̃blø/	CECR::B2 n
 corne	la corne	/kɔʁn/	CECR::B2 n
 corporation	la corporation	/kɔʁpɔʁasjɔ̃/	CECR::C1 n
 corps	le corps	/kɔʁ/	CECR::A2 n
@@ -1594,7 +1555,6 @@ couché	couché	/kuʃe/	adj CECR::A2
 coucou	coucou	/kuku/	CECR::A1 int
 coude	le coude	/kud/	CECR::A2 n
 coudre	coudre	/kudʁ/	CECR::B1 v
-couette	la couette	/kwɛt/	CECR::B1 n
 couler	couler	/kule/	CECR::B1 v
 couleur	la couleur	/kulœʁ/	CECR::A1 n
 coulisses	les coulisses	/kulis/	CECR::B2 n
@@ -1617,7 +1577,6 @@ courber	courber	/kuʁbe/	CECR::B2 v
 coureur	coureur	/kuʁœʁ/	CECR::B1 n
 courir	courir	/kuʁiʁ/	CECR::A1 v
 couronne	la couronne	/kuʁɔn/	CECR::B1 n
-couronner	couronner	/kuʁɔne/	CECR::B2 v
 courriel	le courriel	/kuʁjɛl/	CECR::A2 n
 courrier	le courrier	/kuʁje/	CECR::A2 n
 cours	le cours	/kuʁ/	CECR::A1 n
@@ -1625,14 +1584,11 @@ course	la course	/kuʁs/	CECR::A2 n
 courses	les courses	/kuʁs/	CECR::A1 n
 court	court	/kuʁ/	adj CECR::A1
 court-circuit	le court-circuit	/kuʁsiʁkɥi/	CECR::B2 n
-couscous	le couscous	/kuskus/	CECR::A2 n
 cousin	cousin	/kuzɛ̃/	CECR::A1 n
 coussin	le coussin	/kusɛ̃/	CECR::B1 n
-cousu	cousu	/kuzy/	adj CECR::B2
 couteau	le couteau	/kuto/	CECR::A1 n
 coutume	la coutume	/kutym/	CECR::B1 n
 couture	la couture	/kutyʁ/	CECR::B1 n
-couturier	couturier	/kutyʁje/	CECR::B2 n
 couver	couver	/kuve/	CECR::B2 v
 couvercle	le couvercle	/kuvɛʁkl/	CECR::B1 n
 couvert	couvert	/kuvɛʁ/	adj CECR::A2 n
@@ -1676,7 +1632,6 @@ croissance	la croissance	/kʁwasɑ̃s/	CECR::B2 n
 croissant	croissant	/kʁwasɑ̃/	adj CECR::A1 n
 croisé	croisé	/kʁwaze/	adj CECR::B2
 croix	la croix	/kʁwa/	CECR::B1 n
-croque-monsieur	le croque-monsieur	/kʁɔkməsjø/	CECR::A2 n
 croquer	croquer	/kʁɔke/	CECR::B1 v
 croquis	le croquis	/kʁɔki/	CECR::C1 n
 croyant	croyant	/kʁwajɑ̃/	adj CECR::B2 n
@@ -1685,7 +1640,6 @@ croûte	la croûte	/kʁut/	CECR::B2 n
 cru	cru	/kʁy/	adj CECR::B1
 cruauté	la cruauté	/kʁyote/	CECR::B2 n
 crucial	crucial	/kʁysjal/	adj CECR::B2
-crudités	les crudités	/kʁydite/	CECR::B1 n
 crue	la crue	/kʁy/	CECR::B2 n
 cruel	cruel	/kʁyɛl/	adj CECR::B1
 crâne	le crâne	/kʁan/	CECR::B2 n
@@ -1699,7 +1653,6 @@ créature	la créature	/kʁeatyʁ/	CECR::B2 n
 crédibilité	la crédibilité	/kʁedibilite/	CECR::B2 n
 crédible	crédible	/kʁedibl/	adj CECR::B2
 crédit	le crédit	/kʁedi/	CECR::B1 n
-créditeur	créditeur	/kʁeditœʁ/	adj CECR::C1
 créer	créer	/kʁee/	CECR::A2 v
 crémaillère	la crémaillère	/kʁemajɛʁ/	CECR::B2 n
 créneau	le créneau	/kʁeno/	CECR::B2 n
@@ -1763,7 +1716,9 @@ dater	dater	/date/	CECR::B1 v
 dauphin	le dauphin	/dofɛ̃/	CECR::A2 n
 davantage	davantage	/davɑ̃taʒ/	adv CECR::B1
 de	de	/də/	CECR::A1 prep
+de façon à	de façon à	/də fasɔ̃ a/	CECR::B1 prep
 de nos jours	de nos jours	/də no ʒuʁ/	adv CECR::B1
+de peur de	de peur de	/də pœʁ də/	CECR::B2 prep
 de surcroît	de surcroît	/də syʁkʁwa/	adv CECR::B2
 debout	debout	/dəbu/	adv CECR::A2
 dedans	dedans	/dədɑ̃/	adv CECR::A2
@@ -1844,14 +1799,13 @@ diffuser	diffuser	/difyze/	CECR::B2 v
 diffusion	la diffusion	/difyzjɔ̃/	CECR::B2 n
 différemment	différemment	/difeʁamɑ̃/	adv CECR::B1
 différence	la différence	/difeʁɑ̃s/	CECR::A2 n
+différencier	différencier	/difeʁɑ̃sje/	CECR::B2 v
 différent	différent	/difeʁɑ̃/	adj CECR::A1
 différer	différer	/difeʁe/	CECR::B2 v
 différé	différé	/difeʁe/	adj adv CECR::B2
-digestif	digestif	/diʒɛstif/	adj CECR::B2 n
 digestion	la digestion	/diʒɛstjɔ̃/	CECR::B1 n
 digne	digne	/diɲ/	adj CECR::B2
 dignité	la dignité	/diɲite/	CECR::B2 n
-digue	la digue	/diɡ/	CECR::B2 n
 digérer	digérer	/diʒeʁe/	CECR::B1 v
 dilemme	le dilemme	/dilɛm/	CECR::B2 n
 diligence	la diligence	/diliʒɑ̃s/	CECR::C1 n
@@ -1936,6 +1890,7 @@ doctorant	doctorant	/dɔktɔʁɑ̃/	CECR::B2 n
 doctorat	le doctorat	/dɔktɔʁa/	CECR::B1 n
 document	le document	/dɔkymɑ̃/	CECR::A1 n
 documentaire	le documentaire	/dɔkymɑ̃tɛʁ/	CECR::A2 n
+documentation	la documentation	/dɔkymɑ̃tasjɔ̃/	CECR::B1 n
 doigt	le doigt	/dwa/	CECR::A2 n
 dollar	le dollar	/dɔlaʁ/	CECR::A2 n
 domaine	le domaine	/dɔmɛn/	CECR::B1 n
@@ -1945,7 +1900,6 @@ dominant	dominant	/dɔminɑ̃/	adj CECR::B2
 domination	la domination	/dɔminasjɔ̃/	CECR::C1 n
 dominer	dominer	/dɔmine/	CECR::B2 v
 dominical	dominical	/dɔminikal/	adj CECR::B2
-domino	le domino	/dɔmino/	CECR::B2 n
 dommage	dommage	/dɔmaʒ/	CECR::A2 int n
 don	le don	/dɔ̃/	CECR::B1 n
 donc	donc	/dɔ̃k/	CECR::A1 conj
@@ -2006,15 +1960,13 @@ durement	durement	/dyʁmɑ̃/	adv CECR::B2
 durer	durer	/dyʁe/	CECR::A2 v
 dureté	la dureté	/dyʁte/	CECR::B2 n
 durée	la durée	/dyʁe/	CECR::A2 n
-DVD	le DVD	/de ve de/	abbr CECR::A2 n
 dynamique	dynamique	/dinamik/	adj CECR::A2
+dynamisme	le dynamisme	/dinamism/	CECR::B2 n
 dynastie	la dynastie	/dinasti/	CECR::B2 n
 dès	dès	/dɛ/	CECR::B1 prep
-dé	le dé	/de/	CECR::B2 n
 déballer	déballer	/debale/	CECR::B2 v
 débardeur	le débardeur	/debaʁdœʁ/	CECR::B1 n
 débarquer	débarquer	/debaʁke/	CECR::B2 v
-débarras	le débarras	/debaʁa/	CECR::B2 n
 débarrasser	débarrasser	/debaʁase/	CECR::B1 v
 débat	le débat	/deba/	CECR::B1 n
 débattre	débattre	/debatʁ/	CECR::B2 v
@@ -2051,7 +2003,6 @@ déclarer	déclarer	/deklaʁe/	CECR::B1 v
 déclencher	déclencher	/deklɑ̃ʃe/	CECR::B2 v
 déclin	le déclin	/deklɛ̃/	CECR::B2 n
 décliner	décliner	/dekline/	CECR::B2 v
-décoiffé	décoiffé	/dekwafe/	adj CECR::B2
 décollage	le décollage	/dekɔlaʒ/	CECR::B1 n
 décoller	décoller	/dekɔle/	CECR::A2 v
 décombres	les décombres	/dekɔ̃bʁ/	CECR::C1 n
@@ -2062,7 +2013,6 @@ déconcerté	déconcerté	/dekɔ̃sɛʁte/	adj CECR::C1
 déconseiller	déconseiller	/dekɔ̃sɛje/	CECR::B1 v
 décontracté	décontracté	/dekɔ̃tʁakte/	adj CECR::B1
 décor	le décor	/dekɔʁ/	CECR::B1 n
-décorateur	décorateur	/dekɔʁatœʁ/	CECR::B2 n
 décoratif	décoratif	/dekɔʁatif/	adj CECR::B2
 décoration	la décoration	/dekɔʁasjɔ̃/	CECR::A2 n
 décorer	décorer	/dekɔʁe/	CECR::A2 v
@@ -2079,11 +2029,11 @@ décréter	décréter	/dekʁete/	CECR::B2 v
 décès	le décès	/desɛ/	CECR::B1 n
 décéder	décéder	/desede/	CECR::B2 v
 dédicace	la dédicace	/dedikas/	CECR::B2 n
-dédicacer	dédicacer	/dedikase/	CECR::B2 v
 déduire	déduire	/dedɥiʁ/	CECR::B2 v
 défaire	défaire	/defɛʁ/	CECR::B1 v
 défaite	la défaite	/defɛt/	CECR::B1 n
 défaut	le défaut	/defo/	CECR::B1 n
+défavorable	défavorable	/defavɔʁabl/	adj CECR::B1
 défavorisé	défavorisé	/defavɔʁize/	adj CECR::B2
 défectueux	défectueux	/defɛktɥø/	adj CECR::B2
 défendre	défendre	/defɑ̃dʁ/	CECR::B1 v
@@ -2138,6 +2088,7 @@ démission	la démission	/demisjɔ̃/	CECR::B1 n
 démissionner	démissionner	/demisjɔne/	CECR::B1 v
 démocratie	la démocratie	/demɔkʁasi/	CECR::B1 n
 démocratique	démocratique	/demɔkʁatik/	adj CECR::B2
+démographique	démographique	/demɔɡʁafik/	adj CECR::B2
 démolir	démolir	/demɔliʁ/	CECR::B2 v
 démolition	la démolition	/demɔlisjɔ̃/	CECR::B2 n
 démonstration	la démonstration	/demɔ̃stʁasjɔ̃/	CECR::B1 n
@@ -2186,15 +2137,14 @@ dérouté	dérouté	/deʁute/	adj CECR::C1
 désaccord	le désaccord	/dezakɔʁ/	CECR::B1 n
 désactiver	désactiver	/dezaktive/	CECR::B2 v
 désagréable	désagréable	/dezaɡʁeabl/	adj CECR::A2
-désappointé	désappointé	/dezapwɛ̃te/	adj CECR::C1
 désastre	le désastre	/dezastʁ/	CECR::B1 n
+désastreux	désastreux	/dezastʁø/	adj CECR::B2
 désert	désert	/dezɛʁ/	adj CECR::A2 n
 déserter	déserter	/dezɛʁte/	CECR::B2 v
 désespoir	le désespoir	/dezɛspwaʁ/	CECR::B2 n
 désespérer	désespérer	/dezɛspeʁe/	CECR::B2 v
 désespéré	désespéré	/dezɛspeʁe/	adj CECR::B1
 déshabiller	déshabiller	/dezabije/	CECR::B1 v
-désherber	désherber	/dezɛʁbe/	CECR::C1 v
 désigner	désigner	/deziɲe/	CECR::B2 v
 désinfecter	désinfecter	/dezɛ̃fɛkte/	CECR::B2 v
 désir	le désir	/deziʁ/	CECR::B1 n
@@ -2234,7 +2184,6 @@ dévasté	dévasté	/devaste/	adj CECR::B2
 développement	le développement	/devlɔpmɑ̃/	CECR::B1 n
 développer	développer	/devlɔpe/	CECR::B1 v
 déverser	déverser	/devɛʁse/	CECR::C1 v
-dévisser	dévisser	/devise/	CECR::B2 v
 dévoiler	dévoiler	/devwale/	CECR::B2 v
 dévorer	dévorer	/devɔʁe/	CECR::B2 v
 dévouement	le dévouement	/devumɑ̃/	CECR::B2 n
@@ -2250,6 +2199,7 @@ effectivement	effectivement	/efɛktivmɑ̃/	adv CECR::A2
 effectuer	effectuer	/efɛktɥe/	CECR::B1 v
 effet	effet	/efɛ/	adv CECR::A2 n
 efficace	efficace	/efikas/	adj CECR::B1
+efficacement	efficacement	/efikasmɑ̃/	adv CECR::B1
 efficacité	l'efficacité	/efikasite/	CECR::B1 n
 effondrement	l'effondrement	/efɔ̃dʁəmɑ̃/	CECR::C1 n
 effort	l'effort	/efɔʁ/	CECR::A2 n
@@ -2296,6 +2246,8 @@ empêcher	empêcher	/ɑ̃pɛʃe/	CECR::B1 v
 en	en	/ɑ̃/	CECR::A1 prep pro
 en avant	en avant	/ɑ̃navɑ̃/	CECR::B1 loc
 en avoir marre	en avoir marre	/ɑ̃navwaʁ maʁ/	CECR::A2 v
+en comparaison de	en comparaison de	/ɑ̃ kɔ̃paʁɛzɔ̃ də/	CECR::B2 prep
+en tant que	en tant que	/ɑ̃ tɑ̃ kə/	CECR::B1 prep
 encadrer	encadrer	/ɑ̃kadʁe/	CECR::B2 v
 encaisser	encaisser	/ɑ̃kɛse/	CECR::B2 v
 enceinte	enceinte	/ɑ̃sɛ̃t/	adj CECR::B1 n
@@ -2303,6 +2255,8 @@ enchanté	enchanté	/ɑ̃ʃɑ̃te/	adj CECR::A1
 enchaîner	enchaîner	/ɑ̃ʃene/	CECR::B2 v
 encombrer	encombrer	/ɑ̃kɔ̃bʁe/	CECR::B2 v
 encore	encore	/ɑ̃kɔʁ/	adv CECR::A1
+encourageant	encourageant	/ɑ̃kuʁaʒɑ̃/	adj CECR::B1
+encouragement	l'encouragement	/ɑ̃kuʁaʒmɑ̃/	CECR::B1 n
 encourager	encourager	/ɑ̃kuʁaʒe/	CECR::B1 v
 encre	l'encre	/ɑ̃kʁ/	CECR::B1 n
 endetté	endetté	/ɑ̃dɛte/	adj CECR::B2
@@ -2326,7 +2280,6 @@ engagement	l'engagement	/ɑ̃ɡaʒmɑ̃/	CECR::B1 n
 engager	engager	/ɑ̃ɡaʒe/	CECR::B1 v
 engendrer	engendrer	/ɑ̃ʒɑ̃dʁe/	CECR::B2 v
 engin	l'engin	/ɑ̃ʒɛ̃/	CECR::B2 n
-engrais	l'engrais	/ɑ̃ɡʁɛ/	CECR::B2 n
 engueuler	engueuler	/ɑ̃ɡœle/	CECR::B2 v
 enjeu	l'enjeu	/ɑ̃ʒø/	CECR::B2 n
 enlever	enlever	/ɑ̃lve/	CECR::A2 v
@@ -2342,7 +2295,6 @@ enregistrement	l'enregistrement	/ɑ̃ʁəʒistʁəmɑ̃/	CECR::B1 n
 enregistrer	enregistrer	/ɑ̃ʁəʒistʁe/	CECR::B1 v
 enrhumé	enrhumé	/ɑ̃ʁyme/	adj CECR::A2
 enrichir	enrichir	/ɑ̃ʁiʃiʁ/	CECR::B2 v
-enrouler	enrouler	/ɑ̃ʁule/	CECR::B2 v
 enseignant	enseignant	/ɑ̃sɛɲɑ̃/	CECR::A2 n
 enseigne	l'enseigne	/ɑ̃sɛɲ/	CECR::B2 n
 enseignement	l'enseignement	/ɑ̃sɛɲmɑ̃/	CECR::B1 n
@@ -2357,6 +2309,7 @@ entendre	entendre	/ɑ̃tɑ̃dʁ/	CECR::A1 v
 enterrement	l'enterrement	/ɑ̃tɛʁmɑ̃/	CECR::B2 n
 enterrer	enterrer	/ɑ̃tɛʁe/	CECR::B1 v
 enthousiasme	l'enthousiasme	/ɑ̃tuzjasm/	CECR::B1 n
+enthousiaste	enthousiaste	/ɑ̃tuzjast/	adj CECR::B1
 entier	entier	/ɑ̃tje/	adj CECR::A2
 entité	l'entité	/ɑ̃tite/	CECR::C1 n
 entièrement	entièrement	/ɑ̃tjɛʁmɑ̃/	adv CECR::B1
@@ -2370,6 +2323,7 @@ entraînement	l'entraînement	/ɑ̃tʁɛnmɑ̃/	CECR::B1 n
 entraîner	entraîner	/ɑ̃tʁɛne/	CECR::B1 v
 entraîneur	entraîneur	/ɑ̃tʁɛnœʁ/	CECR::B1 n
 entre	entre	/ɑ̃tʁ/	CECR::A1 prep
+entre-temps	entre-temps	/ɑ̃tʁətɑ̃/	adv CECR::B1
 entreprendre	entreprendre	/ɑ̃tʁəpʁɑ̃dʁ/	CECR::B2 v
 entrepreneur	entrepreneur	/ɑ̃tʁəpʁənœʁ/	CECR::B1 n
 entreprise	l'entreprise	/ɑ̃tʁəpʁiz/	CECR::A1 n
@@ -2395,6 +2349,7 @@ envoi	l'envoi	/ɑ̃vwa/	CECR::B1 n
 envoyer	envoyer	/ɑ̃vwaje/	CECR::A1 v
 envoyé	envoyé	/ɑ̃vwaje/	CECR::B2 n
 erreur	l'erreur	/ɛʁœʁ/	CECR::A2 n
+erroné	erroné	/ɛʁɔne/	adj CECR::B2
 escalade	l'escalade	/ɛskalad/	CECR::B1 n
 escalader	escalader	/ɛskalade/	CECR::B2 v
 escale	l'escale	/ɛskal/	CECR::B1 n
@@ -2585,7 +2540,6 @@ fatal	fatal	/fatal/	adj CECR::B2
 fatigant	fatigant	/fatiɡɑ̃/	adj CECR::A2
 fatigue	la fatigue	/fatiɡ/	CECR::A2 n
 fatigué	fatigué	/fatiɡe/	adj CECR::A1
-faucher	faucher	/foʃe/	CECR::B2 v
 faucon	le faucon	/fokɔ̃/	CECR::C1 n
 faune	la faune	/fon/	CECR::B2 n
 faute	la faute	/fot/	CECR::A2 n
@@ -2595,7 +2549,6 @@ faveur	la faveur	/favœʁ/	CECR::B1 n
 favorable	favorable	/favɔʁabl/	adj CECR::B1
 favori	favori	/favɔʁi/	adj CECR::A2 n
 favoriser	favoriser	/favɔʁize/	CECR::B1 v
-fax	le fax	/faks/	CECR::A2 n
 façade	la façade	/fasad/	CECR::B1 n
 façon	la façon	/fasɔ̃/	CECR::A2 n
 femelle	femelle	/fəmɛl/	adj CECR::B1 n
@@ -2616,12 +2569,10 @@ feuillage	le feuillage	/fœjaʒ/	CECR::B2 n
 feuille	la feuille	/fœj/	CECR::A1 n
 feuilleter	feuilleter	/fœjte/	CECR::B2 v
 feuilleton	le feuilleton	/fœjtɔ̃/	CECR::B1 n
-feutre	le feutre	/føtʁ/	CECR::B1 n
 fiable	fiable	/fjabl/	adj CECR::B1
 fiancé	fiancé	/fjɑ̃se/	adj CECR::B1 n
 fiasco	le fiasco	/fjasko/	CECR::C1 n
 fibre	la fibre	/fibʁ/	CECR::B2 n
-ficelle	la ficelle	/fisɛl/	CECR::B2 n
 fiche	la fiche	/fiʃ/	CECR::A2 n
 ficher	ficher	/fiʃe/	CECR::B1 v
 fichier	le fichier	/fiʃje/	CECR::A2 n
@@ -2660,7 +2611,6 @@ fixe	fixe	/fiks/	adj CECR::B1
 fixer	fixer	/fikse/	CECR::B1 v
 fièrement	fièrement	/fjɛʁmɑ̃/	adv CECR::B2
 fièvre	la fièvre	/fjɛvʁ/	CECR::A2 n
-flacon	le flacon	/flakɔ̃/	CECR::B2 n
 flagrant	flagrant	/flaɡʁɑ̃/	adj CECR::B2
 flamber	flamber	/flɑ̃be/	CECR::B2 v
 flamme	la flamme	/flam/	CECR::B2 n
@@ -2679,11 +2629,9 @@ flotte	la flotte	/flɔt/	CECR::B2 n
 flotter	flotter	/flɔte/	CECR::B2 v
 flou	flou	/flu/	adj CECR::B2
 fluide	fluide	/flɥid/	adj CECR::B2
-fluorescent	fluorescent	/flyɔʁɛsɑ̃/	adj CECR::B2
 flux	le flux	/fly/	CECR::B2 n
 flèche	la flèche	/flɛʃ/	CECR::B1 n
 fléau	le fléau	/fleo/	CECR::C1 n
-flûte	flûte	/flyt/	CECR::A2 int n
 foi	la foi	/fwa/	CECR::B2 n
 foie	le foie	/fwa/	CECR::B1 n
 foire	la foire	/fwaʁ/	CECR::B2 n
@@ -2697,6 +2645,8 @@ fonctionnement	le fonctionnement	/fɔ̃ksjɔnmɑ̃/	CECR::B2 n
 fonctionner	fonctionner	/fɔ̃ksjɔne/	CECR::A2 v
 foncé	foncé	/fɔ̃se/	adj CECR::A2
 fond	le fond	/fɔ̃/	CECR::A2 n
+fondamental	fondamental	/fɔ̃damɑ̃tal/	adj CECR::B1
+fondamentalement	fondamentalement	/fɔ̃damɑ̃talmɑ̃/	adv CECR::B2
 fondateur	fondateur	/fɔ̃datœʁ/	CECR::B2 n
 fondation	la fondation	/fɔ̃dasjɔ̃/	CECR::B2 n
 fonder	fonder	/fɔ̃de/	CECR::B1 v
@@ -2711,8 +2661,8 @@ forcément	forcément	/fɔʁsemɑ̃/	adv CECR::B1
 forestier	forestier	/fɔʁɛstje/	adj CECR::B2
 forfait	le forfait	/fɔʁfɛ/	CECR::B1 n
 forfaitaire	forfaitaire	/fɔʁfɛtɛʁ/	adj CECR::B2
-forger	forger	/fɔʁʒe/	CECR::B2 v
 formalité	la formalité	/fɔʁmalite/	CECR::B1 n
+format	le format	/fɔʁma/	CECR::B1 n
 formation	la formation	/fɔʁmasjɔ̃/	CECR::B1 n
 forme	la forme	/fɔʁm/	CECR::A2 n
 formel	formel	/fɔʁmɛl/	adj CECR::B2
@@ -2732,10 +2682,8 @@ fossile	fossile	/fɔsil/	adj CECR::B2 n
 fossé	le fossé	/fose/	CECR::B2 n
 fou	fou	/fu/	adj CECR::A2 n
 foudre	la foudre	/fudʁ/	CECR::B2 n
-fouetter	fouetter	/fwɛte/	CECR::B2 v
 fouille	la fouille	/fuj/	CECR::B2 n
 fouiller	fouiller	/fuje/	CECR::B2 v
-foulard	le foulard	/fulaʁ/	CECR::A2 n
 foule	la foule	/ful/	CECR::B1 n
 four	le four	/fuʁ/	CECR::A2 n
 four à micro-ondes	le four à micro-ondes	/fuʁa mikʁoɔ̃d/	CECR::A2 n
@@ -2785,9 +2733,9 @@ front	le front	/fʁɔ̃/	CECR::B1 n
 frontière	la frontière	/fʁɔ̃tjɛʁ/	CECR::B1 n
 frotter	frotter	/fʁɔte/	CECR::B2 v
 fruit	le fruit	/fʁɥi/	CECR::A1 n
-fruitier	fruitier	/fʁɥitje/	adj CECR::B2
 frustration	la frustration	/fʁystʁasjɔ̃/	CECR::B2 n
 frère	le frère	/fʁɛʁ/	CECR::A1 n
+fréquemment	fréquemment	/fʁekamɑ̃/	adv CECR::B1
 fréquence	la fréquence	/fʁekɑ̃s/	CECR::B2 n
 fréquent	fréquent	/fʁekɑ̃/	adj CECR::B1
 fréquentation	la fréquentation	/fʁekɑ̃tasjɔ̃/	CECR::B2 n
@@ -2803,7 +2751,6 @@ fumée	la fumée	/fyme/	CECR::B1 n
 funèbre	funèbre	/fynɛbʁ/	adj CECR::B2
 fureur	la fureur	/fyʁœʁ/	CECR::B2 n
 furieux	furieux	/fyʁjø/	adj CECR::B1
-fusil	le fusil	/fyzi/	CECR::B2 n
 fusion	la fusion	/fyzjɔ̃/	CECR::B2 n
 fusionner	fusionner	/fyzjɔne/	CECR::B2 v
 futur	futur	/fytyʁ/	adj CECR::A2 n
@@ -2835,7 +2782,6 @@ gamin	gamin	/ɡamɛ̃/	CECR::B1 n
 gamme	la gamme	/ɡam/	CECR::B1 n
 gant	le gant	/ɡɑ̃/	CECR::A2 n
 garage	le garage	/ɡaʁaʒ/	CECR::A2 n
-garagiste	le / la garagiste	/ɡaʁaʒist/	CECR::B1 n
 garantie	la garantie	/ɡaʁɑ̃ti/	CECR::B1 n
 garantir	garantir	/ɡaʁɑ̃tiʁ/	CECR::B1 v
 garde	la garde	/ɡaʁd/	CECR::B1 n
@@ -2881,6 +2827,7 @@ glacé	glacé	/ɡlase/	adj CECR::B1
 glissant	glissant	/ɡlisɑ̃/	adj CECR::B1
 glisser	glisser	/ɡlise/	CECR::B1 v
 global	global	/ɡlɔbal/	adj CECR::B1
+globalement	globalement	/ɡlɔbalmɑ̃/	adv CECR::B1
 globe	le globe	/ɡlɔb/	CECR::B2 n
 gloire	la gloire	/ɡlwaʁ/	CECR::B2 n
 golf	le golf	/ɡɔlf/	CECR::A2 n
@@ -2916,23 +2863,18 @@ grandir	grandir	/ɡʁɑ̃diʁ/	CECR::A2 v
 grands-parents	les grands-parents	/ɡʁɑ̃paʁɑ̃/	CECR::A1 n
 graphique	le graphique	/ɡʁafik/	CECR::B1 n
 gras	gras	/ɡʁa/	adj CECR::A2 n
-gratin	le gratin	/ɡʁatɛ̃/	CECR::B1 n
-gratiné	gratiné	/ɡʁatine/	adj CECR::B2
 gratitude	la gratitude	/ɡʁatityd/	CECR::B1 n
 gratter	gratter	/ɡʁate/	CECR::B1 v
 gratuit	gratuit	/ɡʁatɥi/	adj CECR::A1
 gratuitement	gratuitement	/ɡʁatɥitmɑ̃/	adv CECR::B1
 grave	grave	/ɡʁav/	adj adv CECR::A2
 gravement	gravement	/ɡʁavmɑ̃/	adv CECR::B1
-graver	graver	/ɡʁave/	CECR::B2 v
 gravir	gravir	/ɡʁaviʁ/	CECR::B2 v
 gravité	la gravité	/ɡʁavite/	CECR::B2 n
 grec	grec	/ɡʁɛk/	adj CECR::A2 n
 grenier	le grenier	/ɡʁənje/	CECR::B1 n
 grenouille	la grenouille	/ɡʁənuj/	CECR::A2 n
 griffe	la griffe	/ɡʁif/	CECR::B2 n
-griffer	griffer	/ɡʁife/	CECR::B2 v
-grignoter	grignoter	/ɡʁiɲɔte/	CECR::B1 v
 grillade	la grillade	/ɡʁijad/	CECR::B1 n
 grille	la grille	/ɡʁij/	CECR::B2 n
 grille-pain	le grille-pain	/ɡʁijpɛ̃/	CECR::B1 n
@@ -2970,7 +2912,6 @@ guéri	guéri	/ɡeʁi/	adj CECR::B1
 guérir	guérir	/ɡeʁiʁ/	CECR::B1 v
 guérison	la guérison	/ɡeʁizɔ̃/	CECR::B2 n
 gymnase	le gymnase	/ʒimnaz/	CECR::A2 n
-gymnastique	la gymnastique	/ʒimnastik/	CECR::A2 n
 gâcher	gâcher	/ɡaʃe/	CECR::B1 v
 gâchis	le gâchis	/ɡaʃi/	CECR::B2 n
 gâteau	le gâteau	/ɡato/	CECR::A1 n
@@ -2983,13 +2924,13 @@ génie	le génie	/ʒeni/	CECR::B2 n
 général	général	/ʒeneʁal/	adj CECR::A2
 généralement	généralement	/ʒeneʁalmɑ̃/	adv CECR::A2
 généraliste	généraliste	/ʒeneʁalist/	adj CECR::B1 n
-générateur	le générateur	/ʒeneʁatœʁ/	CECR::B2 n
 génération	la génération	/ʒeneʁasjɔ̃/	CECR::B1 n
 généreux	généreux	/ʒeneʁø/	adj CECR::B1
 générique	générique	/ʒeneʁik/	adj CECR::B2 n
 générosité	la générosité	/ʒeneʁozite/	CECR::B1 n
 génétique	génétique	/ʒenetik/	adj CECR::B2 n
 génétiquement	génétiquement	/ʒenetikmɑ̃/	adv CECR::C1
+géographique	géographique	/ʒeɔɡʁafik/	adj CECR::B1
 géométrique	géométrique	/ʒeɔmetʁik/	adj CECR::B2
 gérant	gérant	/ʒeʁɑ̃/	CECR::B1 n
 gérer	gérer	/ʒeʁe/	CECR::B1 v
@@ -2997,7 +2938,6 @@ gênant	gênant	/ʒɛnɑ̃/	adj CECR::B1
 gêne	la gêne	/ʒɛn/	CECR::B2 n
 gêner	gêner	/ʒɛne/	CECR::B1 v
 gêné	gêné	/ʒɛne/	adj CECR::B1
-gîte	le gîte	/ʒit/	CECR::B1 n
 habile	habile	/abil/	adj CECR::B2
 habileté	l'habileté	/abilte/	CECR::B2 n
 habiller	habiller	/abije/	CECR::A1 v
@@ -3019,7 +2959,6 @@ hallucination	l'hallucination	/alysinasjɔ̃/	CECR::C1 n
 halte	halte	/alt/	CECR::B2 int n
 hamburger	le hamburger	/ɑ̃bœʁɡœʁ/	CECR::A1 n
 hamster	le hamster	/amstɛʁ/	CECR::A2 n
-hanche	la hanche	/ɑ̃ʃ/	CECR::B2 n
 handicap	le handicap	/ɑ̃dikap/	CECR::B1 n
 handicapé	handicapé	/ɑ̃dikape/	adj CECR::B1 n
 hangar	le hangar	/ɑ̃ɡaʁ/	CECR::C1 n
@@ -3137,6 +3076,7 @@ idiot	idiot	/idjo/	adj CECR::A2 n
 idole	l'idole	/idɔl/	CECR::B2 n
 idéal	idéal	/ideal/	adj CECR::A2 n
 idée	l'idée	/ide/	CECR::A1 n
+idéologie	l'idéologie	/ideɔlɔʒi/	CECR::B2 n
 ignorance	l'ignorance	/iɲɔʁɑ̃s/	CECR::B2 n
 ignorant	ignorant	/iɲɔʁɑ̃/	adj CECR::B1
 ignorer	ignorer	/iɲɔʁe/	CECR::B1 v
@@ -3263,6 +3203,7 @@ indignation	l'indignation	/ɛ̃diɲasjɔ̃/	CECR::B2 n
 indigne	indigne	/ɛ̃diɲ/	adj CECR::C1
 indigné	indigné	/ɛ̃diɲe/	adj CECR::B2
 indiquer	indiquer	/ɛ̃dike/	CECR::A2 v
+indirect	indirect	/ɛ̃diʁɛkt/	adj CECR::B1
 indiscipliné	indiscipliné	/ɛ̃disipline/	adj CECR::B2
 indiscret	indiscret	/ɛ̃diskʁɛ/	adj CECR::B2
 indiscrétion	l'indiscrétion	/ɛ̃diskʁesjɔ̃/	CECR::C1 n
@@ -3276,6 +3217,7 @@ indécis	indécis	/ɛ̃desi/	adj CECR::B2
 indéfendable	indéfendable	/ɛ̃defɑ̃dabl/	adj CECR::C1
 indéfiniment	indéfiniment	/ɛ̃definimɑ̃/	adv CECR::B2
 indéniable	indéniable	/ɛ̃denjabl/	adj CECR::B2
+indépendamment	indépendamment	/ɛ̃depɑ̃damɑ̃/	adv CECR::B2
 indépendance	l'indépendance	/ɛ̃depɑ̃dɑ̃s/	CECR::B1 n
 indépendant	indépendant	/ɛ̃depɑ̃dɑ̃/	adj CECR::B1
 indéterminé	indéterminé	/ɛ̃detɛʁmine/	adj CECR::C1
@@ -3289,9 +3231,8 @@ infidèle	infidèle	/ɛ̃fidɛl/	adj CECR::B2
 infiltrer	infiltrer	/ɛ̃filtʁe/	CECR::C1 v
 infini	infini	/ɛ̃fini/	adj CECR::B2
 infiniment	infiniment	/ɛ̃finimɑ̃/	adv CECR::B2
-infirme	infirme	/ɛ̃fiʁm/	adj CECR::C1 n
-infirmité	l'infirmité	/ɛ̃fiʁmite/	CECR::C1 n
 infirmière	l'infirmière	/ɛ̃fiʁmjɛʁ/	CECR::A1 n
+inflation	l'inflation	/ɛ̃flasjɔ̃/	CECR::B1 n
 infliger	infliger	/ɛ̃fliʒe/	CECR::C1 v
 influence	l'influence	/ɛ̃flyɑ̃s/	CECR::B1 n
 influencer	influencer	/ɛ̃flyɑ̃se/	CECR::B1 v
@@ -3301,6 +3242,7 @@ information	l'information	/ɛ̃fɔʁmasjɔ̃/	CECR::A1 n
 informatique	l'informatique	/ɛ̃fɔʁmatik/	CECR::A2 n
 informer	informer	/ɛ̃fɔʁme/	CECR::A2 v
 infraction	l'infraction	/ɛ̃fʁaksjɔ̃/	CECR::B2 n
+infrastructure	l'infrastructure	/ɛ̃fʁastʁyktyʁ/	CECR::B1 n
 infusion	l'infusion	/ɛ̃fyzjɔ̃/	CECR::B2 n
 inférieur	inférieur	/ɛ̃feʁjœʁ/	adj CECR::B1
 ingrat	ingrat	/ɛ̃ɡʁa/	adj CECR::B2
@@ -3321,6 +3263,7 @@ injustice	l'injustice	/ɛ̃ʒystis/	CECR::B1 n
 innocence	l'innocence	/inɔsɑ̃s/	CECR::B2 n
 innocent	innocent	/inɔsɑ̃/	adj CECR::B1 n
 innombrable	innombrable	/inɔ̃bʁabl/	adj CECR::B2
+innovation	l'innovation	/inɔvasjɔ̃/	CECR::B1 n
 inoffensif	inoffensif	/inɔfɑ̃sif/	adj CECR::B2
 inondation	l'inondation	/inɔ̃dasjɔ̃/	CECR::B1 n
 inonder	inonder	/inɔ̃de/	CECR::B2 v
@@ -3349,6 +3292,7 @@ inspecteur	inspecteur	/ɛ̃spɛktœʁ/	CECR::B1 n
 inspection	l'inspection	/ɛ̃spɛksjɔ̃/	CECR::B2 n
 inspiration	l'inspiration	/ɛ̃spiʁasjɔ̃/	CECR::B1 n
 inspirer	inspirer	/ɛ̃spiʁe/	CECR::B1 v
+instabilité	l'instabilité	/ɛ̃stabilite/	CECR::B2 n
 instable	instable	/ɛ̃stabl/	adj CECR::B2
 installation	l'installation	/ɛ̃stalasjɔ̃/	CECR::B1 n
 installer	installer	/ɛ̃stale/	CECR::A2 v
@@ -3361,6 +3305,7 @@ instructeur	instructeur	/ɛ̃stʁyktœʁ/	CECR::B2 n
 instruction	l'instruction	/ɛ̃stʁyksjɔ̃/	CECR::B1 n
 instruire	instruire	/ɛ̃stʁɥiʁ/	CECR::B2 v
 instrument	l'instrument	/ɛ̃stʁymɑ̃/	CECR::A2 n
+insuffisant	insuffisant	/ɛ̃syfizɑ̃/	adj CECR::B1
 insultant	insultant	/ɛ̃syltɑ̃/	adj CECR::B2
 insulte	l'insulte	/ɛ̃sylt/	CECR::B1 n
 insulter	insulter	/ɛ̃sylte/	CECR::B1 v
@@ -3378,6 +3323,7 @@ intensité	l'intensité	/ɛ̃tɑ̃site/	CECR::B2 n
 intention	l'intention	/ɛ̃tɑ̃sjɔ̃/	CECR::B1 n
 intentionnellement	intentionnellement	/ɛ̃tɑ̃sjɔnɛlmɑ̃/	adv CECR::B2
 interactif	interactif	/ɛ̃tɛʁaktif/	adj CECR::B1
+interaction	l'interaction	/ɛ̃tɛʁaksjɔ̃/	CECR::B2 n
 intercepter	intercepter	/ɛ̃tɛʁsɛpte/	CECR::C1 v
 interdiction	l'interdiction	/ɛ̃tɛʁdiksjɔ̃/	CECR::B1 n
 interdire	interdire	/ɛ̃tɛʁdiʁ/	CECR::A2 v
@@ -3405,7 +3351,6 @@ intervenir	intervenir	/ɛ̃tɛʁvəniʁ/	CECR::B2 v
 intervention	l'intervention	/ɛ̃tɛʁvɑ̃sjɔ̃/	CECR::B1 n
 interview	l'interview	/ɛ̃tɛʁvju/	CECR::B1 n
 interviewer	interviewer	/ɛ̃tɛʁvjuve/	CECR::B1 v
-intestin	l'intestin	/ɛ̃tɛstɛ̃/	CECR::B2 n
 intime	intime	/ɛ̃tim/	adj CECR::B2
 intimider	intimider	/ɛ̃timide/	CECR::B2 v
 intimité	l'intimité	/ɛ̃timite/	CECR::B2 n
@@ -3437,6 +3382,7 @@ inverse	inverse	/ɛ̃vɛʁs/	adj CECR::B2 n
 inverser	inverser	/ɛ̃vɛʁse/	CECR::B2 v
 investigation	l'investigation	/ɛ̃vɛstiɡasjɔ̃/	CECR::B2 n
 investir	investir	/ɛ̃vɛstiʁ/	CECR::B2 v
+investissement	l'investissement	/ɛ̃vɛstismɑ̃/	CECR::B1 n
 investisseur	investisseur	/ɛ̃vɛstisœʁ/	CECR::B2 n
 invincible	invincible	/ɛ̃vɛ̃sibl/	adj CECR::B2
 invisible	invisible	/ɛ̃vizibl/	adj CECR::B1
@@ -3447,12 +3393,14 @@ involontaire	involontaire	/ɛ̃vɔlɔ̃tɛʁ/	adj CECR::B2
 invoquer	invoquer	/ɛ̃vɔke/	CECR::C1 v
 inégalité	l'inégalité	/ineɡalite/	CECR::B1 n
 inévitable	inévitable	/inevitabl/	adj CECR::B1
+inévitablement	inévitablement	/inevitabləmɑ̃/	adv CECR::B2
 ironie	l'ironie	/iʁɔni/	CECR::B2 n
 ironique	ironique	/iʁɔnik/	adj CECR::B1
 irresponsable	irresponsable	/iʁɛspɔ̃sabl/	adj CECR::B1
 irritation	l'irritation	/iʁitasjɔ̃/	CECR::C1 n
 irruption	l'irruption	/iʁypsjɔ̃/	CECR::B2 n
 irrésistible	irrésistible	/iʁezistibl/	adj CECR::B2
+irréversible	irréversible	/iʁevɛʁsibl/	adj CECR::B2
 isolement	l'isolement	/izɔlmɑ̃/	CECR::B2 n
 isoler	isoler	/izɔle/	CECR::B1 v
 isolé	isolé	/izɔle/	adj CECR::B1
@@ -3503,7 +3451,6 @@ journaliste	le / la journaliste	/ʒuʁnalist/	CECR::A1 n
 journée	la journée	/ʒuʁne/	CECR::A1 n
 joyeux	joyeux	/ʒwajø/	adj CECR::A1
 judiciaire	judiciaire	/ʒydisjɛʁ/	adj CECR::B2
-judo	le judo	/ʒydo/	CECR::A2 n
 juge	le / la juge	/ʒyʒ/	CECR::B1 n
 jugement	le jugement	/ʒyʒmɑ̃/	CECR::B2 n
 juger	juger	/ʒyʒe/	CECR::B1 v
@@ -3542,7 +3489,6 @@ laine	la laine	/lɛn/	CECR::B1 n
 laisser	laisser	/lɛse/	CECR::A1 v
 lait	le lait	/lɛ/	CECR::A1 n
 laitier	laitier	/lɛtje/	adj CECR::A2
-lame	la lame	/lam/	CECR::B2 n
 lampe	la lampe	/lɑ̃p/	CECR::A1 n
 lancement	le lancement	/lɑ̃smɑ̃/	CECR::B2 n
 lancer	lancer	/lɑ̃se/	CECR::B1 v
@@ -3581,7 +3527,6 @@ leurre	le leurre	/lœʁ/	CECR::C1 n
 lever	lever	/ləve/	CECR::A1 n v
 leçon	la leçon	/ləsɔ̃/	CECR::A1 n
 liaison	la liaison	/ljɛzɔ̃/	CECR::B2 n
-libeller	libeller	/libele/	CECR::C1 v
 liberté	la liberté	/libɛʁte/	CECR::A2 n
 libraire	le / la libraire	/libʁɛʁ/	CECR::A2 n
 librairie	la librairie	/libʁɛʁi/	CECR::A2 n
@@ -3606,7 +3551,6 @@ limpide	limpide	/lɛ̃pid/	adj CECR::C1
 linge	le linge	/lɛ̃ʒ/	CECR::B1 n
 linguistique	linguistique	/lɛ̃ɡɥistik/	adj CECR::B1 n
 lion	lion	/ljɔ̃/	CECR::A2 n
-liqueur	la liqueur	/likœʁ/	CECR::B2 n
 liquide	liquide	/likid/	adj CECR::B1 n
 lire	lire	/liʁ/	CECR::A1 v
 lisse	lisse	/lis/	adj CECR::B2
@@ -3627,8 +3571,6 @@ localisation	la localisation	/lɔkalizasjɔ̃/	CECR::B2 n
 localiser	localiser	/lɔkalize/	CECR::B1 v
 locataire	le / la locataire	/lɔkatɛʁ/	CECR::B1 n
 location	la location	/lɔkasjɔ̃/	CECR::A2 n
-locomotive	la locomotive	/lɔkɔmɔtiv/	CECR::B2 n
-loge	la loge	/lɔʒ/	CECR::B2 n
 logement	le logement	/lɔʒmɑ̃/	CECR::A2 n
 loger	loger	/lɔʒe/	CECR::B1 v
 logiciel	le logiciel	/lɔʒisjɛl/	CECR::B1 n
@@ -3649,7 +3591,6 @@ lors de	lors de	/lɔʁ də/	CECR::B1 prep
 lorsque	lorsque	/lɔʁskə/	CECR::B1 conj
 lot	le lot	/lo/	CECR::B2 n
 loterie	la loterie	/lɔtʁi/	CECR::B1 n
-louche	louche	/luʃ/	adj CECR::B2 n
 louer	louer	/lwe/	CECR::A2 v
 loup	loup	/lu/	CECR::A2 n
 lourd	lourd	/luʁ/	adj CECR::A2
@@ -3659,7 +3600,6 @@ loyauté	la loyauté	/lwajote/	CECR::B2 n
 loyer	le loyer	/lwaje/	CECR::A2 n
 lucide	lucide	/lysid/	adj CECR::B2
 lueur	la lueur	/lɥœʁ/	CECR::C1 n
-luge	la luge	/lyʒ/	CECR::B1 n
 lui	lui	/lɥi/	CECR::A1 pro
 lui-même	lui-même	/lɥimɛm/	CECR::A2 pro
 lumineux	lumineux	/lyminø/	adj CECR::A2
@@ -3667,7 +3607,6 @@ lumière	la lumière	/lymjɛʁ/	CECR::A1 n
 lundi	le lundi	/lœ̃di/	CECR::A1 n
 lune	la lune	/lyn/	CECR::A2 n
 lunettes	les lunettes	/lynɛt/	CECR::A1 n
-lustre	le lustre	/lystʁ/	CECR::B2 n
 lutte	la lutte	/lyt/	CECR::B1 n
 lutter	lutter	/lyte/	CECR::B1 v
 luxe	le luxe	/lyks/	CECR::B1 n
@@ -3722,6 +3661,7 @@ mairie	la mairie	/mɛʁi/	CECR::A2 n
 mais	mais	/mɛ/	CECR::A1 conj
 maison	la maison	/mɛzɔ̃/	CECR::A1 n
 majeur	majeur	/maʒœʁ/	adj CECR::B1
+majoritaire	majoritaire	/maʒɔʁitɛʁ/	adj CECR::B2
 majorité	la majorité	/maʒɔʁite/	CECR::B1 n
 mal	mal	/mal/	adv CECR::A1 n
 mal à l'aise	mal à l'aise	/mal a lɛz/	CECR::B1 loc
@@ -3767,9 +3707,7 @@ manquer	manquer	/mɑ̃ke/	CECR::A2 v
 manteau	le manteau	/mɑ̃to/	CECR::A1 n
 manuel	manuel	/manɥɛl/	adj CECR::B1 n
 manuscrit	manuscrit	/manyskʁi/	adj CECR::B2 n
-manège	le manège	/manɛʒ/	CECR::B1 n
 manœuvre	la manœuvre	/manœvʁ/	CECR::B2 n
-maquette	la maquette	/makɛt/	CECR::B2 n
 maquillage	le maquillage	/makijaʒ/	CECR::B1 n
 maquiller	maquiller	/makije/	CECR::A2 v
 marais	le marais	/maʁɛ/	CECR::B2 n
@@ -3812,7 +3750,6 @@ masse	la masse	/mas/	CECR::B2 n
 masser	masser	/mase/	CECR::B2 v
 massif	massif	/masif/	adj CECR::B2
 master	le master	/mastɛʁ/	CECR::B1 n
-mat	mat	/mat/	adj CECR::B2
 match	le match	/matʃ/	CECR::A1 n
 matelas	le matelas	/matla/	CECR::B1 n
 maternel	maternel	/matɛʁnɛl/	adj CECR::A2
@@ -3831,9 +3768,7 @@ maussade	maussade	/mosad/	adj CECR::C1
 mauvais	mauvais	/movɛ/	adj CECR::A1
 maximum	maximum	/maksimɔm/	adj CECR::A2 n
 mayonnaise	la mayonnaise	/majɔnɛz/	CECR::A2 n
-maçon	le maçon	/masɔ̃/	CECR::B2 n
 maître	maître	/mɛtʁ/	CECR::B1 n
-maître d'hôtel	le maître d'hôtel	/mɛtʁə dotɛl/	CECR::B2 n
 maîtrise	la maîtrise	/mɛtʁiz/	CECR::B2 n
 maîtriser	maîtriser	/mɛtʁize/	CECR::B1 v
 maïs	le maïs	/mais/	CECR::B1 n
@@ -3853,6 +3788,7 @@ mensonge	le mensonge	/mɑ̃sɔ̃ʒ/	CECR::B1 n
 mensualité	la mensualité	/mɑ̃sɥalite/	CECR::B2 n
 mensuel	mensuel	/mɑ̃sɥɛl/	adj CECR::B1 n
 mental	mental	/mɑ̃tal/	adj CECR::B1
+mentalité	la mentalité	/mɑ̃talite/	CECR::B1 n
 menteur	menteur	/mɑ̃tœʁ/	CECR::B1 n
 menthe	la menthe	/mɑ̃t/	CECR::A2 n
 mention	la mention	/mɑ̃sjɔ̃/	CECR::B2 n
@@ -3889,7 +3825,6 @@ mien	mien	/mjɛ̃/	CECR::B1 pro
 mieux	mieux	/mjø/	adv CECR::A1
 mignon	mignon	/miɲɔ̃/	adj CECR::A2
 migraine	la migraine	/miɡʁɛn/	CECR::B1 n
-mijoter	mijoter	/miʒɔte/	CECR::B2 v
 milieu	le milieu	/miljø/	CECR::A2 n
 militaire	militaire	/militɛʁ/	adj CECR::B1 n
 militant	militant	/militɑ̃/	CECR::B2 n
@@ -3910,6 +3845,7 @@ mini-jupe	la mini-jupe	/miniʒyp/	CECR::B1 n
 minimum	minimum	/minimɔm/	adj CECR::B1 n
 ministre	le / la ministre	/ministʁ/	CECR::B1 n
 ministère	le ministère	/ministɛʁ/	CECR::B1 n
+minoritaire	minoritaire	/minɔʁitɛʁ/	adj CECR::B2
 minorité	la minorité	/minɔʁite/	CECR::B2 n
 minuit	minuit	/minɥi/	CECR::A1 n
 minuscule	minuscule	/minyskyl/	adj CECR::B1
@@ -3937,6 +3873,7 @@ modernisation	la modernisation	/mɔdɛʁnizasjɔ̃/	CECR::B2 n
 moderniser	moderniser	/mɔdɛʁnize/	CECR::B2 v
 modeste	modeste	/mɔdɛst/	adj CECR::B1
 modestie	la modestie	/mɔdɛsti/	CECR::B2 n
+modification	la modification	/mɔdifikasjɔ̃/	CECR::B1 n
 modifier	modifier	/mɔdifje/	CECR::B1 v
 module	le module	/mɔdyl/	CECR::B2 n
 modèle	le modèle	/mɔdɛl/	CECR::A2 n
@@ -3947,7 +3884,6 @@ moindre	moindre	/mwɛ̃dʁ/	adj CECR::B2
 moins	moins	/mwɛ̃/	adv CECR::A1 prep
 mois	le mois	/mwa/	CECR::A1 n
 moitié	la moitié	/mwatje/	CECR::A2 n
-mollet	le mollet	/mɔlɛ/	CECR::B2 n
 moment	le moment	/mɔmɑ̃/	CECR::A1 n
 mon	mon	/mɔ̃/	CECR::A1 det
 monarchie	la monarchie	/mɔnaʁʃi/	CECR::B2 n
@@ -3978,7 +3914,6 @@ morsure	la morsure	/mɔʁsyʁ/	CECR::B2 n
 mort	mort	/mɔʁ/	adj CECR::A2 n
 mortel	mortel	/mɔʁtɛl/	adj CECR::B2
 mosaïque	la mosaïque	/mozaik/	CECR::B2 n
-mosquée	la mosquée	/mɔske/	CECR::B2 n
 mot	le mot	/mo/	CECR::A1 n
 moteur	le moteur	/mɔtœʁ/	CECR::A2 n
 motif	le motif	/mɔtif/	CECR::B1 n
@@ -3992,19 +3927,16 @@ mouchoir	le mouchoir	/muʃwaʁ/	CECR::A2 n
 mouiller	mouiller	/muje/	CECR::B1 v
 mouillé	mouillé	/muje/	adj CECR::A2
 moulant	moulant	/mulɑ̃/	adj CECR::B2
-moulin	le moulin	/mulɛ̃/	CECR::B1 n
 mourir	mourir	/muʁiʁ/	CECR::A2 v
 mousse	la mousse	/mus/	CECR::B1 n
 moustache	la moustache	/mustaʃ/	CECR::A2 n
 moustique	le moustique	/mustik/	CECR::A2 n
-moutarde	la moutarde	/mutaʁd/	CECR::A2 n
 mouton	le mouton	/mutɔ̃/	CECR::A2 n
 mouvement	le mouvement	/muvmɑ̃/	CECR::B1 n
 mouvementé	mouvementé	/muvmɑ̃te/	adj CECR::B2
 moyen	moyen	/mwajɛ̃/	adj CECR::A2 n
 Moyen Âge	le Moyen Âge	/mwajɛ naʒ/	CECR::B1 n
 moyenne	la moyenne	/mwajɛn/	CECR::B1 n
-muesli	le muesli	/mysli/	CECR::A2 n
 muet	muet	/mɥɛ/	adj CECR::B1
 multicolore	multicolore	/myltikɔlɔʁ/	adj CECR::B1
 multiculturalisme	le multiculturalisme	/myltikyltyʁalism/	CECR::B2 n
@@ -4015,9 +3947,9 @@ multiplication	la multiplication	/myltiplikasjɔ̃/	CECR::B2 n
 multiplier	multiplier	/myltiplije/	CECR::B1 v
 multitude	la multitude	/myltityd/	CECR::B2 n
 municipal	municipal	/mynisipal/	adj CECR::B1
+municipalité	la municipalité	/mynisipalite/	CECR::B1 n
 munir	munir	/myniʁ/	CECR::B2 v
 mur	le mur	/myʁ/	CECR::A1 n
-mural	mural	/myʁal/	adj CECR::B2
 murmure	le murmure	/myʁmyʁ/	CECR::B2 n
 murmurer	murmurer	/myʁmyʁe/	CECR::B1 v
 muscle	le muscle	/myskl/	CECR::A2 n
@@ -4031,6 +3963,7 @@ musique	la musique	/myzik/	CECR::A1 n
 musulman	musulman	/myzylmɑ̃/	adj CECR::B1 n
 musée	le musée	/myze/	CECR::A1 n
 mutation	la mutation	/mytasjɔ̃/	CECR::B2 n
+mutuel	mutuel	/mytɥɛl/	adj CECR::B2
 mutuellement	mutuellement	/mytɥɛlmɑ̃/	adv CECR::B2
 mystère	le mystère	/mistɛʁ/	CECR::B1 n
 mystérieux	mystérieux	/misteʁjø/	adj CECR::B1
@@ -4038,7 +3971,6 @@ mythe	le mythe	/mit/	CECR::B2 n
 mâcher	mâcher	/maʃe/	CECR::B2 v
 mâchoire	la mâchoire	/maʃwaʁ/	CECR::B2 n
 mâle	mâle	/mal/	adj CECR::B2 n
-mèche	la mèche	/mɛʃ/	CECR::B2 n
 mère	la mère	/mɛʁ/	CECR::A1 n
 mètre	le mètre	/mɛtʁ/	CECR::A2 n
 mécanicien	mécanicien	/mekanisjɛ̃/	CECR::A2 n
@@ -4052,7 +3984,7 @@ médaille	la médaille	/medaj/	CECR::B1 n
 médecin	le / la médecin	/medsɛ̃/	CECR::A1 n
 médecine	la médecine	/medsin/	CECR::A2 n
 média	le média	/medja/	CECR::B1 n
-médiathèque	la médiathèque	/medjatɛk/	CECR::A2 n
+médiation	la médiation	/medjasjɔ̃/	CECR::C1 n
 médiatique	médiatique	/medjatik/	adj CECR::B2
 médiatisation	la médiatisation	/medjatizasjɔ̃/	CECR::C1 n
 médical	médical	/medikal/	adj CECR::A2
@@ -4089,6 +4021,7 @@ métier	le métier	/metje/	CECR::A2 n
 métis	métis	/metis/	adj CECR::C1 n
 métro	le métro	/metʁo/	CECR::A1 n
 métropole	la métropole	/metʁɔpɔl/	CECR::B1 n
+météo	la météo	/meteo/	CECR::A2 n
 météorite	la météorite	/meteɔʁit/	CECR::C1 n
 météorologique	météorologique	/meteɔʁɔlɔʒik/	adj CECR::B2
 mêler	mêler	/mɛle/	CECR::B2 v
@@ -4101,8 +4034,6 @@ nage	la nage	/naʒ/	CECR::B1 n
 nager	nager	/naʒe/	CECR::A1 v
 nageur	nageur	/naʒœʁ/	CECR::B1 n
 naissance	la naissance	/nɛsɑ̃s/	CECR::A2 n
-nappe	la nappe	/nap/	CECR::B1 n
-narine	la narine	/naʁin/	CECR::B2 n
 natal	natal	/natal/	adj CECR::B1
 natation	la natation	/natasjɔ̃/	CECR::A2 n
 nation	la nation	/nasjɔ̃/	CECR::B1 n
@@ -4148,7 +4079,6 @@ noce	la noce	/nɔs/	CECR::B2 n
 nocturne	nocturne	/nɔktyʁn/	adj CECR::B1 n
 noir	noir	/nwaʁ/	adj CECR::A1
 noircir	noircir	/nwaʁsiʁ/	CECR::B2 v
-noisette	la noisette	/nwazɛt/	CECR::B1 n
 noix	la noix	/nwa/	CECR::A2 n
 nom	le nom	/nɔ̃/	CECR::A1 n
 nombre	le nombre	/nɔ̃bʁ/	CECR::A1 n
@@ -4195,12 +4125,12 @@ nul	nul	/nyl/	adj CECR::A2
 nullement	nullement	/nylmɑ̃/	adv CECR::C1
 numérique	numérique	/nymeʁik/	adj CECR::B1
 numéro	le numéro	/nymeʁo/	CECR::A1 n
-nuque	la nuque	/nyk/	CECR::B2 n
 néanmoins	néanmoins	/neɑ̃mwɛ̃/	adv CECR::B2
 nécessaire	nécessaire	/nesesɛʁ/	adj CECR::A2
 nécessairement	nécessairement	/nesesɛʁmɑ̃/	adv CECR::B1
 nécessité	la nécessité	/nesesite/	CECR::B1 n
 négatif	négatif	/neɡatif/	adj CECR::B1
+négligeable	négligeable	/neɡliʒabl/	adj CECR::B2
 négligence	la négligence	/neɡliʒɑ̃s/	CECR::B2 n
 négligent	négligent	/neɡliʒɑ̃/	adj CECR::B2
 négliger	négliger	/neɡliʒe/	CECR::B2 v
@@ -4313,7 +4243,6 @@ originalité	l'originalité	/ɔʁiʒinalite/	CECR::B1 n
 origine	l'origine	/ɔʁiʒin/	CECR::A2 n
 ornement	l'ornement	/ɔʁnəmɑ̃/	CECR::C1 n
 orphelin	orphelin	/ɔʁfəlɛ̃/	adj CECR::B1 n
-orphelinat	l'orphelinat	/ɔʁfəlina/	CECR::B2 n
 orteil	l'orteil	/ɔʁtɛj/	CECR::B1 n
 orthographe	l'orthographe	/ɔʁtɔɡʁaf/	CECR::A2 n
 os	l'os	/ɔs/	CECR::B1 n
@@ -4332,7 +4261,6 @@ ours	ours	/uʁs/	CECR::A2 n
 outil	l'outil	/uti/	CECR::A2 n
 outrage	l'outrage	/utʁaʒ/	CECR::C1 n
 outre	outre	/utʁ/	adv CECR::B2 prep
-outre-mer	outre-mer	/utʁəmɛʁ/	adv CECR::B2
 outré	outré	/utʁe/	adj CECR::C1
 ouvert	ouvert	/uvɛʁ/	adj CECR::A1
 ouverture	l'ouverture	/uvɛʁtyʁ/	CECR::A2 n
@@ -4345,6 +4273,7 @@ ovation	l'ovation	/ɔvasjɔ̃/	CECR::C1 n
 oxygène	l'oxygène	/ɔksiʒɛn/	CECR::B1 n
 ozone	l'ozone	/ozon/	CECR::B2 n
 où	où	/u/	adv CECR::A1
+pacifique	pacifique	/pasifik/	adj CECR::B1
 pack	le pack	/pak/	CECR::B1 n
 pacte	le pacte	/pakt/	CECR::B2 n
 page	la page	/paʒ/	CECR::A1 n
@@ -4356,7 +4285,6 @@ pair	pair	/pɛʁ/	adj CECR::B2 n
 paire	la paire	/pɛʁ/	CECR::A2 n
 paisible	paisible	/pezibl/	adj CECR::B2
 paix	la paix	/pɛ/	CECR::A2 n
-palace	le palace	/palas/	CECR::B2 n
 palais	le palais	/palɛ/	CECR::B1 n
 palette	la palette	/palɛt/	CECR::C1 n
 palier	le palier	/palje/	CECR::B2 n
@@ -4364,7 +4292,6 @@ palmarès	le palmarès	/palmaʁɛs/	CECR::B2 n
 palmier	le palmier	/palmje/	CECR::B1 n
 palpable	palpable	/palpabl/	adj CECR::C1
 palpitant	palpitant	/palpitɑ̃/	adj CECR::C1
-pamplemousse	le pamplemousse	/pɑ̃pləmus/	CECR::A2 n
 panier	le panier	/panje/	CECR::A2 n
 panique	la panique	/panik/	CECR::B1 n
 paniquer	paniquer	/panike/	CECR::B1 v
@@ -4376,7 +4303,6 @@ pantalon	le pantalon	/pɑ̃talɔ̃/	CECR::A1 n
 pantoufle	la pantoufle	/pɑ̃tufl/	CECR::B1 n
 papa	le papa	/papa/	CECR::A1 n
 pape	le pape	/pap/	CECR::B1 n
-papeterie	la papeterie	/papɛtʁi/	CECR::A2 n
 papi	le papi	/papi/	CECR::A2 n
 papier	le papier	/papje/	CECR::A1 n
 papillon	le papillon	/papijɔ̃/	CECR::A2 n
@@ -4386,11 +4312,11 @@ par	par	/paʁ/	CECR::A1 prep
 par cœur	par cœur	/paʁ kœʁ/	CECR::A2 loc
 par-dessus	par-dessus	/paʁdəsy/	CECR::B1 prep
 parabole	la parabole	/paʁabɔl/	CECR::C1 n
-parachute	le parachute	/paʁaʃyt/	CECR::B2 n
 parade	la parade	/paʁad/	CECR::B2 n
 paradis	le paradis	/paʁadi/	CECR::B1 n
 paragraphe	le paragraphe	/paʁaɡʁaf/	CECR::B1 n
 parallèle	parallèle	/paʁalɛl/	adj CECR::B2
+parallèlement	parallèlement	/paʁalɛlmɑ̃/	adv CECR::B2
 paralyser	paralyser	/paʁalize/	CECR::B2 v
 paralysé	paralysé	/paʁalize/	adj CECR::B2
 paranoïa	la paranoïa	/paʁanɔja/	CECR::C1 n
@@ -4464,7 +4390,6 @@ passionnant	passionnant	/pasjɔnɑ̃/	adj CECR::A2
 passionner	passionner	/pasjɔne/	CECR::B1 v
 passionné	passionné	/pasjɔne/	adj CECR::A2 n
 passé	passé	/pase/	adj CECR::A1 n prep
-pastille	la pastille	/pastij/	CECR::B2 n
 patate	la patate	/patat/	CECR::B1 n
 paternel	paternel	/patɛʁnɛl/	adj CECR::B1
 paternité	la paternité	/patɛʁnite/	CECR::B2 n
@@ -4496,18 +4421,15 @@ payé	payé	/peje/	adj CECR::B1
 peau	la peau	/po/	CECR::A2 n
 peigne	le peigne	/pɛɲ/	CECR::A2 n
 peigner	peigner	/peɲe/	CECR::A2 v
-peignoir	le peignoir	/pɛɲwaʁ/	CECR::B2 n
 peindre	peindre	/pɛ̃dʁ/	CECR::A2 v
 peine	la peine	/pɛn/	CECR::B1 n
 peint	peint	/pɛ̃/	adj CECR::B1
 peintre	le / la peintre	/pɛ̃tʁ/	CECR::A2 n
 peinture	la peinture	/pɛ̃tyʁ/	CECR::A2 n
 peler	peler	/pəle/	CECR::B2 v
-pelle	la pelle	/pɛl/	CECR::B1 n
 pelouse	la pelouse	/pəluz/	CECR::B1 n
 pencher	pencher	/pɑ̃ʃe/	CECR::B1 v
 pendant	pendant	/pɑ̃dɑ̃/	CECR::A1 prep
-pendentif	le pendentif	/pɑ̃dɑ̃tif/	CECR::B2 n
 penderie	la penderie	/pɑ̃dʁi/	CECR::B2 n
 pendre	pendre	/pɑ̃dʁ/	CECR::B2 v
 pendule	la pendule	/pɑ̃dyl/	CECR::B2 n
@@ -4554,6 +4476,7 @@ perturber	perturber	/pɛʁtyʁbe/	CECR::B2 v
 pervers	pervers	/pɛʁvɛʁ/	adj CECR::C1 n
 pesanteur	la pesanteur	/pəzɑ̃tœʁ/	CECR::C1 n
 peser	peser	/pəze/	CECR::A2 v
+pessimiste	pessimiste	/pesimist/	adj CECR::B1
 peste	la peste	/pɛst/	CECR::B2 n
 pesticide	le pesticide	/pɛstisid/	CECR::B1 n
 petit	petit	/pəti/	adj CECR::A1
@@ -4599,8 +4522,6 @@ piloter	piloter	/pilɔte/	CECR::B2 v
 pilule	la pilule	/pilyl/	CECR::B1 n
 piment	le piment	/pimɑ̃/	CECR::B1 n
 pin	le pin	/pɛ̃/	CECR::B2 n
-pince	la pince	/pɛ̃s/	CECR::B2 n
-pinceau	le pinceau	/pɛ̃so/	CECR::B2 n
 ping-pong	le ping-pong	/piŋpɔŋ/	CECR::A2 n
 pipe	la pipe	/pip/	CECR::B2 n
 pique-nique	le pique-nique	/piknik/	CECR::A2 n
@@ -4611,7 +4532,6 @@ pirater	pirater	/piʁate/	CECR::B1 v
 pire	pire	/piʁ/	adj CECR::A2 n
 pis	pis	/pi/	adv CECR::B2
 piscine	la piscine	/pisin/	CECR::A1 n
-pistache	la pistache	/pistaʃ/	CECR::B1 n
 piste	la piste	/pist/	CECR::B1 n
 piston	le piston	/pistɔ̃/	CECR::C1 n
 pitié	la pitié	/pitje/	CECR::B1 n
@@ -4671,7 +4591,6 @@ plus	plus	/ply/	adv CECR::A1
 plusieurs	plusieurs	/plyzjœʁ/	CECR::A1 det pro
 plutôt	plutôt	/plyto/	adv CECR::A2
 pluvieux	pluvieux	/plyvjø/	adj CECR::A2
-plâtre	le plâtre	/platʁ/	CECR::B2 n
 PME	la PME	/pe ɛm ə/	abbr CECR::B2 n
 PNB	le PNB	/pe ɛn be/	abbr CECR::C1 n
 pneu	le pneu	/pnø/	CECR::B1 n
@@ -4750,10 +4669,8 @@ pot	le pot	/po/	CECR::A2 n
 potable	potable	/pɔtabl/	adj CECR::B1
 potager	potager	/pɔtaʒe/	adj CECR::B2 n
 pote	le / la pote	/pɔt/	CECR::B1 n
-poteau	le poteau	/pɔto/	CECR::B2 n
 potentiel	potentiel	/pɔtɑ̃sjɛl/	adj CECR::B2 n
 potentiellement	potentiellement	/pɔtɑ̃sjɛlmɑ̃/	adv CECR::B2
-pou	le pou	/pu/	CECR::B2 n
 poubelle	la poubelle	/pubɛl/	CECR::A2 n
 pouce	le pouce	/pus/	CECR::B1 n
 poudre	la poudre	/pudʁ/	CECR::B1 n
@@ -4776,7 +4693,6 @@ pourvu que	pourvu que	/puʁvy kə/	CECR::B1 conj
 pousser	pousser	/puse/	CECR::A2 v
 poussin	le poussin	/pusɛ̃/	CECR::B1 n
 poussière	la poussière	/pusjɛʁ/	CECR::B1 n
-poussiéreux	poussiéreux	/pusjeʁø/	adj CECR::B2
 poussée	la poussée	/puse/	CECR::B2 n
 pouvoir	pouvoir	/puvwaʁ/	CECR::A1 n v
 poème	le poème	/pɔɛm/	CECR::A2 n
@@ -4815,6 +4731,7 @@ principal	principal	/pʁɛ̃sipal/	adj CECR::A2
 principalement	principalement	/pʁɛ̃sipalmɑ̃/	adv CECR::B1
 principe	le principe	/pʁɛ̃sip/	CECR::B1 n
 printemps	le printemps	/pʁɛ̃tɑ̃/	CECR::A1 n
+prioritaire	prioritaire	/pʁijɔʁitɛʁ/	adj CECR::B1
 priorité	la priorité	/pʁijɔʁite/	CECR::B1 n
 pris	pris	/pʁi/	adj CECR::A2
 prise	la prise	/pʁiz/	CECR::B1 n
@@ -4863,6 +4780,7 @@ profondément	profondément	/pʁɔfɔ̃demɑ̃/	adv CECR::B2
 programme	le programme	/pʁɔɡʁam/	CECR::A2 n
 programmer	programmer	/pʁɔɡʁame/	CECR::B1 v
 progresser	progresser	/pʁɔɡʁɛse/	CECR::B1 v
+progressif	progressif	/pʁɔɡʁɛsif/	adj CECR::B1
 progression	la progression	/pʁɔɡʁɛsjɔ̃/	CECR::B2 n
 progressivement	progressivement	/pʁɔɡʁesivmɑ̃/	adv CECR::B1
 progrès	le progrès	/pʁɔɡʁɛ/	CECR::A2 n
@@ -4877,6 +4795,7 @@ prolonger	prolonger	/pʁɔlɔ̃ʒe/	CECR::B1 v
 promenade	la promenade	/pʁɔmnad/	CECR::A2 n
 promener	promener	/pʁɔmne/	CECR::A1 v
 promesse	la promesse	/pʁɔmɛs/	CECR::B1 n
+prometteur	prometteur	/pʁɔmɛtœʁ/	adj CECR::B1
 promettre	promettre	/pʁɔmɛtʁ/	CECR::A2 v
 promotion	la promotion	/pʁɔmɔsjɔ̃/	CECR::B1 n
 promouvoir	promouvoir	/pʁɔmuvwaʁ/	CECR::B2 v
@@ -4921,7 +4840,6 @@ provoquer	provoquer	/pʁɔvɔke/	CECR::B1 v
 proximité	la proximité	/pʁɔksimite/	CECR::B1 n
 prudence	la prudence	/pʁydɑ̃s/	CECR::B2 n
 prudent	prudent	/pʁydɑ̃/	adj CECR::B1
-prune	la prune	/pʁyn/	CECR::A2 n
 près	près	/pʁɛ/	adv CECR::A1
 pré	le pré	/pʁe/	CECR::B1 n
 précaution	la précaution	/pʁekosjɔ̃/	CECR::B2 n
@@ -4972,6 +4890,8 @@ prétention	la prétention	/pʁetɑ̃sjɔ̃/	CECR::B2 n
 prétexte	le prétexte	/pʁetɛkst/	CECR::B1 n
 prévenant	prévenant	/pʁevnɑ̃/	adj CECR::C1
 prévenir	prévenir	/pʁevniʁ/	CECR::B1 v
+préventif	préventif	/pʁevɑ̃tif/	adj CECR::B2
+prévention	la prévention	/pʁevɑ̃sjɔ̃/	CECR::B1 n
 prévisible	prévisible	/pʁevizibl/	adj CECR::B2
 prévision	la prévision	/pʁevizjɔ̃/	CECR::B1 n
 prévoir	prévoir	/pʁevwaʁ/	CECR::A2 v
@@ -5011,12 +4931,10 @@ pâle	pâle	/pal/	adj CECR::B1
 Pâques	Pâques	/pak/	CECR::A2 n
 pâte	la pâte	/pat/	CECR::A2 n
 pâtisserie	la pâtisserie	/patisʁi/	CECR::A2 n
-pâté	le pâté	/pate/	CECR::A2 n
 père	le père	/pɛʁ/	CECR::A1 n
 péage	le péage	/peaʒ/	CECR::B2 n
 pédale	la pédale	/pedal/	CECR::B1 n
 pédaler	pédaler	/pedale/	CECR::B1 v
-pédant	pédant	/pedɑ̃/	adj CECR::C1
 pénal	pénal	/penal/	adj CECR::B2
 pénible	pénible	/penibl/	adj CECR::B1
 pénétrer	pénétrer	/penetʁe/	CECR::B2 v
@@ -5024,7 +4942,6 @@ péril	le péril	/peʁil/	CECR::B2 n
 périmètre	le périmètre	/peʁimɛtʁ/	CECR::C1 n
 périmé	périmé	/peʁime/	adj CECR::B1
 période	la période	/peʁjɔd/	CECR::A2 n
-pétanque	la pétanque	/petɑ̃k/	CECR::B1 n
 pétition	la pétition	/petisjɔ̃/	CECR::B2 n
 pétrole	le pétrole	/petʁɔl/	CECR::B1 n
 pêche	la pêche	/pɛʃ/	CECR::A2 n
@@ -5064,8 +4981,8 @@ qui	qui	/ki/	CECR::A1 pro
 quiconque	quiconque	/kikɔ̃k/	CECR::B2 pro
 quinzaine	la quinzaine	/kɛ̃zɛn/	CECR::B1 n
 quinze	quinze	/kɛ̃z/	CECR::A1 num
-quiproquo	le quiproquo	/kipʁɔko/	CECR::C1 n
 quittance	la quittance	/kitɑ̃s/	CECR::B2 n
+quitte à	quitte à	/kit a/	CECR::B2 prep
 quitter	quitter	/kite/	CECR::A2 v
 quoi	quoi	/kwa/	CECR::A1 pro
 quoique	quoique	/kwakə/	CECR::B2 conj
@@ -5087,14 +5004,12 @@ racisme	le racisme	/ʁasism/	CECR::B1 n
 raciste	raciste	/ʁasist/	adj CECR::B1 n
 raconter	raconter	/ʁakɔ̃te/	CECR::A1 v
 radar	le radar	/ʁadaʁ/	CECR::B1 n
-radiateur	le radiateur	/ʁadjatœʁ/	CECR::B1 n
 radiation	la radiation	/ʁadjasjɔ̃/	CECR::B2 n
 radical	radical	/ʁadikal/	adj CECR::B2
 radieux	radieux	/ʁadjø/	adj CECR::B2
 radio	la radio	/ʁadjo/	CECR::A1 n
 radioactif	radioactif	/ʁadjɔaktif/	adj CECR::B2
 radioactivité	la radioactivité	/ʁadjɔaktivite/	CECR::C1 n
-radis	le radis	/ʁadi/	CECR::B1 n
 radoter	radoter	/ʁadɔte/	CECR::C1 v
 rafale	la rafale	/ʁafal/	CECR::B2 n
 rafraîchir	rafraîchir	/ʁafʁɛʃiʁ/	CECR::B1 v
@@ -5114,7 +5029,6 @@ rallumer	rallumer	/ʁalyme/	CECR::B1 v
 ramasser	ramasser	/ʁamase/	CECR::A2 v
 ramener	ramener	/ʁamne/	CECR::A2 v
 rampe	la rampe	/ʁɑ̃p/	CECR::B2 n
-ramper	ramper	/ʁɑ̃pe/	CECR::B2 v
 rancune	la rancune	/ʁɑ̃kyn/	CECR::B2 n
 rancœur	la rancœur	/ʁɑ̃kœʁ/	CECR::C1 n
 randonneur	randonneur	/ʁɑ̃dɔnœʁ/	CECR::B1 n
@@ -5157,7 +5071,6 @@ rayonner	rayonner	/ʁɛjɔne/	CECR::C1 v
 rayure	la rayure	/ʁɛjyʁ/	CECR::B1 n
 raz-de-marée	le raz-de-marée	/ʁadmaʁe/	CECR::C1 n
 rebelle	rebelle	/ʁəbɛl/	adj CECR::B2 n
-reboucher	reboucher	/ʁəbuʃe/	CECR::B2 v
 recette	la recette	/ʁəsɛt/	CECR::A2 n
 recevoir	recevoir	/ʁəsəvwaʁ/	CECR::A1 v
 recharger	recharger	/ʁəʃaʁʒe/	CECR::A2 v
@@ -5235,6 +5148,7 @@ relief	le relief	/ʁəljɛf/	CECR::B2 n
 relier	relier	/ʁəlje/	CECR::B1 v
 religieux	religieux	/ʁəliʒjø/	adj CECR::B1
 religion	la religion	/ʁəliʒjɔ̃/	CECR::A2 n
+relire	relire	/ʁəliʁ/	CECR::A2 v
 relâche	la relâche	/ʁəlaʃ/	CECR::C1 n
 relâcher	relâcher	/ʁəlaʃe/	CECR::B2 v
 relâché	relâché	/ʁəlaʃe/	adj CECR::C1
@@ -5310,6 +5224,7 @@ requête	la requête	/ʁəkɛt/	CECR::B2 n
 respect	le respect	/ʁɛspɛ/	CECR::B1 n
 respectable	respectable	/ʁɛspɛktabl/	adj CECR::B2
 respecter	respecter	/ʁɛspɛkte/	CECR::A2 v
+respectif	respectif	/ʁɛspɛktif/	adj CECR::B2
 respectueux	respectueux	/ʁɛspɛktɥø/	adj CECR::B1
 respiration	la respiration	/ʁɛspiʁasjɔ̃/	CECR::B1 n
 respiratoire	respiratoire	/ʁɛspiʁatwaʁ/	adj CECR::B2
@@ -5330,6 +5245,7 @@ restaurer	restaurer	/ʁɛstɔʁe/	CECR::B2 v
 reste	le reste	/ʁɛst/	CECR::A2 n
 rester	rester	/ʁɛste/	CECR::A1 v
 resto	le resto	/ʁɛsto/	CECR::A2 n
+restriction	la restriction	/ʁɛstʁiksjɔ̃/	CECR::B1 n
 retard	le retard	/ʁətaʁ/	CECR::A1 n
 retarder	retarder	/ʁətaʁde/	CECR::B1 v
 retenir	retenir	/ʁətniʁ/	CECR::B1 v
@@ -5395,14 +5311,12 @@ robotique	la robotique	/ʁɔbɔtik/	CECR::B2 n
 robuste	robuste	/ʁɔbyst/	adj CECR::B2
 roche	la roche	/ʁɔʃ/	CECR::B1 n
 rocher	le rocher	/ʁɔʃe/	CECR::B1 n
-rocheux	rocheux	/ʁɔʃø/	adj CECR::B2
 rock	le rock	/ʁɔk/	CECR::A1 n
 roi	le roi	/ʁwa/	CECR::A2 n
 romain	romain	/ʁɔmɛ̃/	adj CECR::B1
 roman	le roman	/ʁɔmɑ̃/	CECR::A2 n
 romance	la romance	/ʁɔmɑ̃s/	CECR::B2 n
 romancier	romancier	/ʁɔmɑ̃sje/	CECR::B1 n
-romancé	romancé	/ʁɔmɑ̃se/	adj CECR::C1
 romantique	romantique	/ʁɔmɑ̃tik/	adj CECR::A2
 rompre	rompre	/ʁɔ̃pʁ/	CECR::B2 v
 rond	rond	/ʁɔ̃/	adj CECR::A2
@@ -5428,7 +5342,6 @@ rouvrir	rouvrir	/ʁuvʁiʁ/	CECR::B1 v
 roux	roux	/ʁu/	adj CECR::A2
 royal	royal	/ʁwajal/	adj CECR::B1
 royaume	le royaume	/ʁwajom/	CECR::B1 n
-ruban	le ruban	/ʁybɑ̃/	CECR::B2 n
 rubrique	la rubrique	/ʁybʁik/	CECR::B1 n
 rude	rude	/ʁyd/	adj CECR::B2
 rue	la rue	/ʁy/	CECR::A1 n
@@ -5445,8 +5358,6 @@ ruse	la ruse	/ʁyz/	CECR::B2 n
 russe	russe	/ʁys/	adj CECR::A2 n
 rythme	le rythme	/ʁitm/	CECR::B1 n
 râler	râler	/ʁale/	CECR::B1 v
-râper	râper	/ʁape/	CECR::B1 v
-râpé	râpé	/ʁape/	adj CECR::A2
 règle	la règle	/ʁɛɡl/	CECR::A2 n
 règlement	le règlement	/ʁɛɡləmɑ̃/	CECR::B1 n
 règne	le règne	/ʁɛɲ/	CECR::B2 n
@@ -5510,7 +5421,6 @@ régresser	régresser	/ʁeɡʁɛse/	CECR::C1 v
 régression	la régression	/ʁeɡʁɛsjɔ̃/	CECR::C1 n
 régulier	régulier	/ʁeɡylje/	adj CECR::B1
 régulièrement	régulièrement	/ʁeɡyljɛʁmɑ̃/	adv CECR::A2
-réimprimer	réimprimer	/ʁeɛ̃pʁime/	CECR::C1 v
 réinsertion	la réinsertion	/ʁeɛ̃sɛʁsjɔ̃/	CECR::B2 n
 réintégrer	réintégrer	/ʁeɛ̃teɡʁe/	CECR::C1 v
 réjouir	réjouir	/ʁeʒwiʁ/	CECR::B2 v
@@ -5522,10 +5432,10 @@ répandre	répandre	/ʁepɑ̃dʁ/	CECR::B2 v
 réparateur	réparateur	/ʁepaʁatœʁ/	adj CECR::B1 n
 réparation	la réparation	/ʁepaʁasjɔ̃/	CECR::B1 n
 réparer	réparer	/ʁepaʁe/	CECR::A2 v
+répartition	la répartition	/ʁepaʁtisjɔ̃/	CECR::B2 n
 répertoire	le répertoire	/ʁepɛʁtwaʁ/	CECR::B2 n
 répit	le répit	/ʁepi/	CECR::C1 n
 répliquer	répliquer	/ʁeplike/	CECR::B2 v
-répondeur	le répondeur	/ʁepɔ̃dœʁ/	CECR::A2 n
 répondre	répondre	/ʁepɔ̃dʁ/	CECR::A1 v
 réponse	la réponse	/ʁepɔ̃s/	CECR::A1 n
 réprimer	réprimer	/ʁepʁime/	CECR::B2 v
@@ -5541,8 +5451,8 @@ réseau	le réseau	/ʁezo/	CECR::B1 n
 réservation	la réservation	/ʁezɛʁvasjɔ̃/	CECR::A2 n
 réserve	la réserve	/ʁezɛʁv/	CECR::B1 n
 réserver	réserver	/ʁezɛʁve/	CECR::A1 v
-réservoir	le réservoir	/ʁezɛʁvwaʁ/	CECR::B2 n
 résidence	la résidence	/ʁezidɑ̃s/	CECR::A2 n
+résident	résident	/ʁezidɑ̃/	CECR::B1 n
 résidentiel	résidentiel	/ʁezidɑ̃sjɛl/	adj CECR::B2
 résider	résider	/ʁezide/	CECR::B1 v
 résistance	la résistance	/ʁezistɑ̃s/	CECR::B1 n
@@ -5553,6 +5463,7 @@ résolution	la résolution	/ʁezɔlysjɔ̃/	CECR::B2 n
 résonner	résonner	/ʁezɔne/	CECR::B2 v
 résoudre	résoudre	/ʁezudʁ/	CECR::B1 v
 résultat	le résultat	/ʁezylta/	CECR::A2 n
+résulter	résulter	/ʁezylte/	CECR::B1 v
 résumer	résumer	/ʁezyme/	CECR::B1 v
 résumé	le résumé	/ʁezyme/	CECR::B1 n
 rétablir	rétablir	/ʁetabliʁ/	CECR::B2 v
@@ -5568,7 +5479,6 @@ réussite	la réussite	/ʁeysit/	CECR::B1 n
 réveil	le réveil	/ʁevɛj/	CECR::A2 n
 réveiller	réveiller	/ʁevɛje/	CECR::A1 v
 réveillon	le réveillon	/ʁevɛjɔ̃/	CECR::B1 n
-réveillonner	réveillonner	/ʁevɛjɔne/	CECR::C1 v
 réviser	réviser	/ʁevize/	CECR::B1 v
 révision	la révision	/ʁevizjɔ̃/	CECR::B1 n
 révolte	la révolte	/ʁevɔlt/	CECR::B2 n
@@ -5578,8 +5488,6 @@ révolutionnaire	révolutionnaire	/ʁevɔlysjɔnɛʁ/	adj CECR::B1 n
 révolutionner	révolutionner	/ʁevɔlysjɔne/	CECR::B2 v
 révélation	la révélation	/ʁevelasjɔ̃/	CECR::B2 n
 révéler	révéler	/ʁevele/	CECR::B1 v
-rééditer	rééditer	/ʁeedite/	CECR::C1 v
-réédition	la réédition	/ʁeedisjɔ̃/	CECR::C1 n
 rêve	le rêve	/ʁɛv/	CECR::A2 n
 rêver	rêver	/ʁɛve/	CECR::A2 v
 rêveur	rêveur	/ʁɛvœʁ/	adj CECR::B2 n
@@ -5628,13 +5536,11 @@ saisir	saisir	/sɛziʁ/	CECR::B1 v
 saison	la saison	/sɛzɔ̃/	CECR::A1 n
 saisonnier	saisonnier	/sɛzɔnje/	adj CECR::B2
 salade	la salade	/salad/	CECR::A1 n
-saladier	le saladier	/saladje/	CECR::B1 n
 salaire	le salaire	/salɛʁ/	CECR::A2 n
 salarié	salarié	/salaʁje/	adj CECR::B1 n
 sale	sale	/sal/	adj CECR::A2
 saleté	la saleté	/salte/	CECR::B1 n
 salir	salir	/saliʁ/	CECR::B1 v
-salière	la salière	/saljɛʁ/	CECR::B1 n
 salle	la salle	/sal/	CECR::A1 n
 salle de bains	la salle de bains	/sal də bɛ̃/	CECR::A1 n
 salle à manger	la salle à manger	/sala mɑ̃ʒe/	CECR::A1 n
@@ -5658,15 +5564,14 @@ santé	santé	/sɑ̃te/	CECR::A1 int n
 sapin	le sapin	/sapɛ̃/	CECR::A2 n
 sarcasme	le sarcasme	/saʁkasm/	CECR::C1 n
 sarcastique	sarcastique	/saʁkastik/	adj CECR::B2
-sardine	la sardine	/saʁdin/	CECR::A2 n
 satellite	le satellite	/satɛlit/	CECR::B1 n
 satirique	satirique	/satiʁik/	adj CECR::C1
 satisfaction	la satisfaction	/satisfaksjɔ̃/	CECR::B1 n
 satisfaire	satisfaire	/satisfɛʁ/	CECR::B1 v
+satisfaisant	satisfaisant	/satisfəzɑ̃/	adj CECR::B1
 satisfait	satisfait	/satisfɛ/	adj CECR::A2
 sauce	la sauce	/sos/	CECR::A2 n
 saucisse	la saucisse	/sosis/	CECR::A2 n
-saucisson	le saucisson	/sosisɔ̃/	CECR::A2 n
 sauf	sauf	/sof/	CECR::A2 prep
 saumon	le saumon	/somɔ̃/	CECR::A2 n
 saut	le saut	/so/	CECR::B1 n
@@ -5712,21 +5617,16 @@ scénariste	le / la scénariste	/senaʁist/	CECR::B2 n
 se	se	/sə/	CECR::A1 pro
 se débrouiller	se débrouiller	/sə debʁuje/	CECR::B1 v
 se dégrader	se dégrader	/sə deɡʁade/	CECR::B2 v
-se démaquiller	se démaquiller	/sə demakije/	CECR::B1 v
 se dérouler	se dérouler	/sə deʁule/	CECR::B1 v
 se détériorer	se détériorer	/sə deteʁjɔʁe/	CECR::B2 v
-se faner	se faner	/sə fane/	CECR::B2 v
 se faufiler	se faufiler	/sə fofile/	CECR::C1 v
 se fier	se fier	/sə fje/	CECR::B2 v
 se figurer	se figurer	/sə fiɡyʁe/	CECR::C1 v
 se froisser	se froisser	/sə fʁwase/	CECR::B2 v
 se marrer	se marrer	/sə maʁe/	CECR::B2 v
 se moquer de	se moquer de	/sə mɔke də/	CECR::B1 v
-se moucher	se moucher	/sə muʃe/	CECR::B1 v
 se méfier	se méfier	/sə mefje/	CECR::B1 v
-se parfumer	se parfumer	/sə paʁfyme/	CECR::B1 v
 se rappeler	se rappeler	/sə ʁaple/	CECR::A2 v
-se recoiffer	se recoiffer	/sə ʁəkwafe/	CECR::B1 v
 se remarier	se remarier	/sə ʁəmaʁje/	CECR::B1 v
 se remémorer	se remémorer	/sə ʁəmemɔʁe/	CECR::C1 v
 se réfugier	se réfugier	/sə ʁefyʒje/	CECR::B2 v
@@ -5781,11 +5681,9 @@ serein	serein	/səʁɛ̃/	adj CECR::B2
 seringue	la seringue	/səʁɛ̃ɡ/	CECR::B2 n
 serment	le serment	/sɛʁmɑ̃/	CECR::B2 n
 serpent	le serpent	/sɛʁpɑ̃/	CECR::A2 n
-serpillière	la serpillière	/sɛʁpijɛʁ/	CECR::B2 n
 serre	la serre	/sɛʁ/	CECR::B1 n
 serrer	serrer	/sɛʁe/	CECR::B1 v
 serrure	la serrure	/sɛʁyʁ/	CECR::B1 n
-serrurier	serrurier	/sɛʁyʁje/	CECR::B2 n
 serré	serré	/sɛʁe/	adj CECR::B1
 serveur	serveur	/sɛʁvœʁ/	CECR::A1 n
 serviable	serviable	/sɛʁvjabl/	adj CECR::B1
@@ -5813,6 +5711,7 @@ signaler	signaler	/siɲale/	CECR::B1 v
 signature	la signature	/siɲatyʁ/	CECR::B1 n
 signe	le signe	/siɲ/	CECR::A2 n
 signer	signer	/siɲe/	CECR::A2 v
+significatif	significatif	/siɲifikatif/	adj CECR::B2
 signification	la signification	/siɲifikasjɔ̃/	CECR::B1 n
 signifier	signifier	/siɲifje/	CECR::B1 v
 silence	le silence	/silɑ̃s/	CECR::A2 n
@@ -5822,6 +5721,7 @@ similaire	similaire	/similɛʁ/	adj CECR::B1
 simple	simple	/sɛ̃pl/	adj CECR::A1
 simplement	simplement	/sɛ̃pləmɑ̃/	adv CECR::A2
 simplicité	la simplicité	/sɛ̃plisite/	CECR::B1 n
+simplifier	simplifier	/sɛ̃plifje/	CECR::B1 v
 simulation	la simulation	/simylasjɔ̃/	CECR::B2 n
 simuler	simuler	/simyle/	CECR::B2 v
 sincère	sincère	/sɛ̃sɛʁ/	adj CECR::B1
@@ -5872,6 +5772,7 @@ soldat	soldat	/sɔlda/	CECR::A2 n
 solde	le solde	/sɔld/	CECR::A2 n
 soleil	le soleil	/sɔlɛj/	CECR::A1 n
 solennel	solennel	/sɔlanɛl/	adj CECR::B2
+solidaire	solidaire	/sɔlidɛʁ/	adj CECR::B1
 solidarité	la solidarité	/sɔlidaʁite/	CECR::B1 n
 solide	solide	/sɔlid/	adj CECR::B1
 solitaire	solitaire	/sɔlitɛʁ/	adj CECR::B1
@@ -5895,7 +5796,6 @@ sonner	sonner	/sɔne/	CECR::A2 v
 sonnerie	la sonnerie	/sɔnʁi/	CECR::B1 n
 sonnette	la sonnette	/sɔnɛt/	CECR::B1 n
 sonore	sonore	/sɔnɔʁ/	adj CECR::B2
-sorcier	sorcier	/sɔʁsje/	CECR::B2 n
 sordide	sordide	/sɔʁdid/	adj CECR::C1
 sort	le sort	/sɔʁ/	CECR::B2 n
 sorte	la sorte	/sɔʁt/	CECR::A2 n
@@ -5949,11 +5849,9 @@ soutien-gorge	le soutien-gorge	/sutjɛ̃ɡɔʁʒ/	CECR::A2 n
 souvenir	le souvenir	/suvniʁ/	CECR::A2 n
 souvent	souvent	/suvɑ̃/	adv CECR::A1
 souverain	souverain	/suvʁɛ̃/	adj CECR::C1 n
-soviétique	soviétique	/sɔvjetik/	adj CECR::B2
 soûler	soûler	/sule/	CECR::B2 v
 spacieux	spacieux	/spasjø/	adj CECR::B1
 spaghetti	le spaghetti	/spaɡɛti/	CECR::A1 n
-sparadrap	le sparadrap	/spaʁadʁa/	CECR::B1 n
 spatial	spatial	/spasjal/	adj CECR::B2
 spectacle	le spectacle	/spɛktakl/	CECR::A2 n
 spectaculaire	spectaculaire	/spɛktakylɛʁ/	adj CECR::B1
@@ -5977,7 +5875,6 @@ spécialité	la spécialité	/spesjalite/	CECR::A2 n
 spécifique	spécifique	/spesifik/	adj CECR::B2
 spécimen	le spécimen	/spesimɛn/	CECR::C1 n
 square	le square	/skwaʁ/	CECR::B1 n
-squash	le squash	/skwaʃ/	CECR::B1 n
 squelette	le squelette	/skəlɛt/	CECR::B2 n
 stabilisation	la stabilisation	/stabilizasjɔ̃/	CECR::C1 n
 stabiliser	stabiliser	/stabilize/	CECR::B2 v
@@ -5994,11 +5891,12 @@ station	la station	/stasjɔ̃/	CECR::A1 n
 station-service	la station-service	/stasjɔ̃sɛʁvis/	CECR::A2 n
 stationnement	le stationnement	/stasjɔnmɑ̃/	CECR::B1 n
 stationner	stationner	/stasjɔne/	CECR::B1 v
+statistique	la statistique	/statistik/	CECR::B1 n
 statue	la statue	/staty/	CECR::B1 n
 statut	le statut	/staty/	CECR::B2 n
 steak	le steak	/stɛk/	CECR::A1 n
-steward	le steward	/stiwaʁt/	CECR::A2 n
 stimulant	stimulant	/stimylɑ̃/	adj CECR::B2 n
+stock	le stock	/stɔk/	CECR::B1 n
 stockage	le stockage	/stɔkaʒ/	CECR::B2 n
 stocker	stocker	/stɔke/	CECR::B2 v
 stop	stop	/stɔp/	CECR::A2 int n
@@ -6010,6 +5908,7 @@ stretching	le stretching	/stʁɛtʃiŋ/	CECR::B1 n
 strict	strict	/stʁikt/	adj CECR::B1
 strictement	strictement	/stʁiktəmɑ̃/	adv CECR::B2
 structure	la structure	/stʁyktyʁ/	CECR::B1 n
+structuré	structuré	/stʁyktyʁe/	adj CECR::B2
 studio	le studio	/stydjo/	CECR::A2 n
 stupide	stupide	/stypid/	adj CECR::A2
 stupidité	la stupidité	/stypidite/	CECR::B2 n
@@ -6031,7 +5930,6 @@ subventionner	subventionner	/sybvɑ̃sjɔne/	CECR::B2 v
 successeur	successeur	/syksɛsœʁ/	CECR::B2 n
 successif	successif	/syksesif/	adj CECR::B2
 succession	la succession	/syksɛsjɔ̃/	CECR::C1 n
-succursale	la succursale	/sykyʁsal/	CECR::B2 n
 succès	le succès	/syksɛ/	CECR::A2 n
 succéder	succéder	/syksede/	CECR::B2 v
 sucre	le sucre	/sykʁ/	CECR::A1 n
@@ -6075,7 +5973,6 @@ surface	la surface	/syʁfas/	CECR::B1 n
 surfer	surfer	/sœʁfe/	CECR::A2 v
 surgelé	surgelé	/syʁʒəle/	adj CECR::A2 n
 surgir	surgir	/syʁʒiʁ/	CECR::B2 v
-surligneur	le surligneur	/syʁliɲœʁ/	CECR::A2 n
 surmenage	le surmenage	/syʁmənaʒ/	CECR::B2 n
 surmonter	surmonter	/syʁmɔ̃te/	CECR::B2 v
 surnom	le surnom	/syʁnɔ̃/	CECR::B1 n
@@ -6116,6 +6013,7 @@ syndicat	le syndicat	/sɛ̃dika/	CECR::B1 n
 syndrome	le syndrome	/sɛ̃dʁom/	CECR::B2 n
 synthétique	synthétique	/sɛ̃tetik/	adj CECR::B2
 système	le système	/sistɛm/	CECR::B1 n
+systématiquement	systématiquement	/sistematikmɑ̃/	adv CECR::B2
 sèche-cheveux	le sèche-cheveux	/sɛʃʃəvø/	CECR::A2 n
 séance	la séance	/seɑ̃s/	CECR::B1 n
 sécher	sécher	/seʃe/	CECR::A2 v
@@ -6153,8 +6051,6 @@ tabagisme	le tabagisme	/tabaʒism/	CECR::B2 n
 table	la table	/tabl/	CECR::A1 n
 tableau	le tableau	/tablo/	CECR::A1 n
 tablette	la tablette	/tablɛt/	CECR::A2 n
-tablier	le tablier	/tablije/	CECR::B1 n
-tabouret	le tabouret	/tabuʁɛ/	CECR::B2 n
 tache	la tache	/taʃ/	CECR::B1 n
 tacher	tacher	/taʃe/	CECR::B2 v
 tact	le tact	/takt/	CECR::C1 n
@@ -6166,7 +6062,6 @@ taire	taire	/tɛʁ/	CECR::B1 v
 talent	le talent	/talɑ̃/	CECR::B1 n
 talentueux	talentueux	/talɑ̃tɥø/	adj CECR::B1
 talon	le talon	/talɔ̃/	CECR::B1 n
-tambour	le tambour	/tɑ̃buʁ/	CECR::B1 n
 tandis que	tandis que	/tɑ̃di kə/	CECR::B1 conj
 tant	tant	/tɑ̃/	adv CECR::B1
 tant pis	tant pis	/tɑ̃ pi/	CECR::A2 loc
@@ -6180,7 +6075,6 @@ tarder	tarder	/taʁde/	CECR::B1 v
 tardif	tardif	/taʁdif/	adj CECR::B2
 tarif	le tarif	/taʁif/	CECR::A2 n
 tarte	la tarte	/taʁt/	CECR::A2 n
-tartine	la tartine	/taʁtin/	CECR::A2 n
 tas	le tas	/ta/	CECR::B1 n
 tasse	la tasse	/tas/	CECR::A1 n
 tatillon	tatillon	/tatijɔ̃/	adj CECR::C1
@@ -6251,6 +6145,8 @@ thème	le thème	/tɛm/	CECR::B1 n
 thèse	la thèse	/tɛz/	CECR::B2 n
 thé	le thé	/te/	CECR::A1 n
 théorie	la théorie	/teɔʁi/	CECR::B1 n
+théorique	théorique	/teɔʁik/	adj CECR::B2
+théoriquement	théoriquement	/teɔʁikmɑ̃/	adv CECR::B2
 thérapeute	le / la thérapeute	/teʁapøt/	CECR::B2 n
 thérapie	la thérapie	/teʁapi/	CECR::B2 n
 théâtral	théâtral	/teatʁal/	adj CECR::B2
@@ -6268,7 +6164,6 @@ tirage	le tirage	/tiʁaʒ/	CECR::B2 n
 tirer	tirer	/tiʁe/	CECR::A2 v
 tiroir	le tiroir	/tiʁwaʁ/	CECR::A2 n
 tiré	tiré	/tiʁe/	adj CECR::B2
-tisser	tisser	/tise/	CECR::B2 v
 tissu	le tissu	/tisy/	CECR::B1 n
 titre	le titre	/titʁ/	CECR::B1 n
 titulaire	le / la titulaire	/titylɛʁ/	CECR::B2 n
@@ -6294,7 +6189,6 @@ tonneau	le tonneau	/tɔno/	CECR::B2 n
 tonnerre	le tonnerre	/tɔnɛʁ/	CECR::B1 n
 top	top	/tɔp/	adj CECR::B1 n
 torche	la torche	/tɔʁʃ/	CECR::B2 n
-torchon	le torchon	/tɔʁʃɔ̃/	CECR::B2 n
 tordre	tordre	/tɔʁdʁ/	CECR::B2 v
 tordu	tordu	/tɔʁdy/	adj CECR::B2
 tornade	la tornade	/tɔʁnad/	CECR::B1 n
@@ -6335,7 +6229,6 @@ traditionnellement	traditionnellement	/tʁadisjɔnɛlmɑ̃/	adv CECR::B1
 traduction	la traduction	/tʁadyksjɔ̃/	CECR::A2 n
 traduire	traduire	/tʁadɥiʁ/	CECR::A2 v
 trafic	le trafic	/tʁafik/	CECR::B1 n
-trafiquant	trafiquant	/tʁafikɑ̃/	CECR::B2 n
 tragique	tragique	/tʁaʒik/	adj CECR::B1
 tragédie	la tragédie	/tʁaʒedi/	CECR::B1 n
 trahir	trahir	/tʁaiʁ/	CECR::B1 v
@@ -6387,8 +6280,6 @@ tremper	tremper	/tʁɑ̃pe/	CECR::B1 v
 trempé	trempé	/tʁɑ̃pe/	adj CECR::B1
 trentaine	la trentaine	/tʁɑ̃tɛn/	CECR::A2 n
 trente	trente	/tʁɑ̃t/	CECR::A1 num
-trente-et-un	trente-et-un	/tʁɑ̃teœ̃/	CECR::A1 num
-tresse	la tresse	/tʁɛs/	CECR::B1 n
 tri	le tri	/tʁi/	CECR::B1 n
 triangle	le triangle	/tʁijɑ̃ɡl/	CECR::B1 n
 triangulaire	triangulaire	/tʁijɑ̃ɡylɛʁ/	adj CECR::C1
@@ -6408,10 +6299,8 @@ triste	triste	/tʁist/	adj CECR::A1
 tristesse	la tristesse	/tʁistɛs/	CECR::B1 n
 trois	trois	/tʁwa/	CECR::A1 num
 troisième	troisième	/tʁwazjɛm/	adj CECR::A1
-trombone	le trombone	/tʁɔ̃bɔn/	CECR::B2 n
 tromper	tromper	/tʁɔ̃pe/	CECR::B1 v
 tromperie	la tromperie	/tʁɔ̃pʁi/	CECR::C1 n
-trompette	la trompette	/tʁɔ̃pɛt/	CECR::A2 n
 tronc	le tronc	/tʁɔ̃/	CECR::B2 n
 trop	trop	/tʁo/	adv CECR::A1
 tropical	tropical	/tʁɔpikal/	adj CECR::B1
@@ -6422,7 +6311,6 @@ trouble	trouble	/tʁubl/	adj CECR::B2 n
 troubler	troubler	/tʁuble/	CECR::B2 v
 troupe	la troupe	/tʁup/	CECR::B2 n
 troupeau	le troupeau	/tʁupo/	CECR::B2 n
-trousse	la trousse	/tʁus/	CECR::A2 n
 trouver	trouver	/tʁuve/	CECR::A1 v
 truc	le truc	/tʁyk/	CECR::A2 n
 très	très	/tʁɛ/	adv CECR::A1
@@ -6496,8 +6384,10 @@ ustensile	l'ustensile	/ystɑ̃sil/	CECR::B2 n
 usure	l'usure	/yzyʁ/	CECR::C1 n
 usé	usé	/yze/	adj CECR::B1
 utile	utile	/ytil/	adj CECR::A1
+utilisateur	utilisateur	/ytilizatœʁ/	CECR::B1 n
 utilisation	l'utilisation	/ytilizasjɔ̃/	CECR::B1 n
 utiliser	utiliser	/ytilize/	CECR::A1 v
+utilité	l'utilité	/ytilite/	CECR::B1 n
 vacances	les vacances	/vakɑ̃s/	CECR::A1 n
 vacarme	le vacarme	/vakaʁm/	CECR::B2 n
 vaccin	le vaccin	/vaksɛ̃/	CECR::B1 n
@@ -6522,6 +6412,7 @@ vanité	la vanité	/vanite/	CECR::C1 n
 vanter	vanter	/vɑ̃te/	CECR::B2 v
 vapeur	la vapeur	/vapœʁ/	CECR::B1 n
 variable	variable	/vaʁjabl/	adj CECR::B1
+variation	la variation	/vaʁjasjɔ̃/	CECR::B1 n
 varier	varier	/vaʁje/	CECR::B1 v
 varié	varié	/vaʁje/	adj CECR::B1
 variété	la variété	/vaʁjete/	CECR::B1 n
@@ -6549,7 +6440,6 @@ verdir	verdir	/vɛʁdiʁ/	CECR::C1 v
 verdure	la verdure	/vɛʁdyʁ/	CECR::B2 n
 verger	le verger	/vɛʁʒe/	CECR::B2 n
 verglas	le verglas	/vɛʁɡla/	CECR::B1 n
-vernis	le vernis	/vɛʁni/	CECR::B2 n
 verre	le verre	/vɛʁ/	CECR::A1 n
 verrouiller	verrouiller	/vɛʁuje/	CECR::B2 v
 vers	vers	/vɛʁ/	CECR::A1 prep
@@ -6569,7 +6459,6 @@ via	via	/vja/	CECR::B1 prep
 viable	viable	/vjabl/	adj CECR::C1
 viande	la viande	/vjɑ̃d/	CECR::A1 n
 vibrer	vibrer	/vibʁe/	CECR::B2 v
-vibreur	le vibreur	/vibʁœʁ/	CECR::B2 n
 vice	le vice	/vis/	CECR::C1 n
 vicieux	vicieux	/visjø/	adj CECR::B2
 victime	la victime	/viktim/	CECR::B1 n
@@ -6578,7 +6467,6 @@ vide	vide	/vid/	adj CECR::A2 n
 vider	vider	/vide/	CECR::B1 v
 vidéo	la vidéo	/video/	CECR::A1 n
 vie	la vie	/vi/	CECR::A1 n
-vieillard	le vieillard	/vjɛjaʁ/	CECR::B1 n
 vieillesse	la vieillesse	/vjɛjɛs/	CECR::B2 n
 vieillir	vieillir	/vjɛjiʁ/	CECR::B1 v
 vierge	vierge	/vjɛʁʒ/	adj CECR::B2 n
@@ -6619,7 +6507,6 @@ vision	la vision	/vizjɔ̃/	CECR::B1 n
 visite	la visite	/vizit/	CECR::A1 n
 visiter	visiter	/vizite/	CECR::A1 v
 visiteur	visiteur	/vizitœʁ/	CECR::A2 n
-visser	visser	/vise/	CECR::B2 v
 visuel	visuel	/vizɥɛl/	adj CECR::B2
 vital	vital	/vital/	adj CECR::B2
 vite	vite	/vit/	adv CECR::A1
@@ -6636,7 +6523,6 @@ vocation	la vocation	/vɔkasjɔ̃/	CECR::B2 n
 vogue	la vogue	/vɔɡ/	CECR::B2 n
 voici	voici	/vwasi/	CECR::A1 prep
 voie	la voie	/vwa/	CECR::B1 n
-voile	le voile	/vwal/	CECR::B2 n
 voilà	voilà	/vwala/	CECR::A1 int prep
 voir	voir	/vwaʁ/	CECR::A1 v
 voire	voire	/vwaʁ/	adv CECR::B2
@@ -6682,6 +6568,7 @@ véranda	la véranda	/veʁɑ̃da/	CECR::B2 n
 vérification	la vérification	/veʁifikasjɔ̃/	CECR::B1 n
 vérifier	vérifier	/veʁifje/	CECR::A2 v
 véritable	véritable	/veʁitabl/	adj CECR::B1
+véritablement	véritablement	/veʁitabləmɑ̃/	adv CECR::B2
 vérité	la vérité	/veʁite/	CECR::A2 n
 vétéran	vétéran	/veteʁɑ̃/	CECR::C1 n
 vétérinaire	vétérinaire	/veteʁinɛʁ/	adj CECR::B1 n
@@ -6704,9 +6591,10 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 à contrecœur	à contrecœur	/a kɔ̃tʁəkœʁ/	CECR::C1 loc
 à demi-mot	à demi-mot	/a dəmimo/	CECR::C1 loc
 à l'improviste	à l'improviste	/a lɛ̃pʁɔvist/	CECR::B2 loc
+à l'instar de	à l'instar de	/a lɛ̃staʁ də/	CECR::C1 prep
 à moins que	à moins que	/a mwɛ̃ kə/	CECR::B1 conj
+à même de	à même de	/a mɛm də/	CECR::B2 prep
 à plus tard	à plus tard	/a ply taʁ/	CECR::A1 int
-à verse	à verse	/a vɛʁs/	CECR::B2 loc
 âge	l'âge	/aʒ/	CECR::A1 n
 âgé	âgé	/aʒe/	adj CECR::A2
 âme	l'âme	/am/	CECR::B1 n
@@ -6747,8 +6635,8 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 économie	l'économie	/ekɔnɔmi/	CECR::B1 n
 économique	économique	/ekɔnɔmik/	adj CECR::A2
 économiser	économiser	/ekɔnɔmize/	CECR::A2 v
+économiste	l'économiste	/ekɔnɔmist/	CECR::B1 n
 écorcher	écorcher	/ekɔʁʃe/	CECR::C1 v
-écossais	écossais	/ekɔsɛ/	adj CECR::B1
 écouler	écouler	/ekule/	CECR::B2 v
 écoute	l'écoute	/ekut/	CECR::B1 n
 écouter	écouter	/ekute/	CECR::A1 v
@@ -6824,6 +6712,7 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 ému	ému	/emy/	adj CECR::B1
 énergie	l'énergie	/enɛʁʒi/	CECR::A2 n
 énergique	énergique	/enɛʁʒik/	adj CECR::B1
+énergétique	énergétique	/enɛʁʒetik/	adj CECR::B1
 énervant	énervant	/enɛʁvɑ̃/	adj CECR::B1
 énervement	l'énervement	/enɛʁvəmɑ̃/	CECR::B2 n
 énerver	énerver	/enɛʁve/	CECR::A2 v
@@ -6843,10 +6732,8 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 éphémère	éphémère	/efemɛʁ/	adj CECR::B2
 épice	l'épice	/epis/	CECR::A2 n
 épicerie	l'épicerie	/episʁi/	CECR::A2 n
-épicier	épicier	/episje/	CECR::B1 n
 épicé	épicé	/epise/	adj CECR::A2
 épidémie	l'épidémie	/epidemi/	CECR::B1 n
-épingle	l'épingle	/epɛ̃ɡl/	CECR::B1 n
 épique	épique	/epik/	adj CECR::B2
 épisode	l'épisode	/epizɔd/	CECR::A2 n
 éplucher	éplucher	/eplyʃe/	CECR::A2 v
@@ -6863,6 +6750,7 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 épée	l'épée	/epe/	CECR::B2 n
 équation	l'équation	/ekwasjɔ̃/	CECR::B2 n
 équilibre	l'équilibre	/ekilibʁ/	CECR::B1 n
+équilibrer	équilibrer	/ekilibʁe/	CECR::B1 v
 équilibré	équilibré	/ekilibʁe/	adj CECR::B1
 équipage	l'équipage	/ekipaʒ/	CECR::B2 n
 équipe	l'équipe	/ekip/	CECR::A2 n
@@ -6924,7 +6812,6 @@ zéro	zéro	/zeʁo/	CECR::A1 num
 évanoui	évanoui	/evanwi/	adj CECR::B2
 évasion	l'évasion	/evazjɔ̃/	CECR::B2 n
 éveiller	éveiller	/evɛje/	CECR::B2 v
-éventail	l'éventail	/evɑ̃taj/	CECR::B2 n
 éventuel	éventuel	/evɑ̃tɥɛl/	adj CECR::B2
 évidemment	évidemment	/evidamɑ̃/	adv CECR::A2
 évidence	l'évidence	/evidɑ̃s/	CECR::B1 n

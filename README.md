@@ -3,7 +3,7 @@
 # 你唯一需要的 TCF 法语卡组
 
 虽然标题是 TCF，但这其实是一个内容丰富的通用 Anki 法语词汇卡组<br>
-包含 **6900+ 常用词**（按 **A1–C1 分级**），每个词都有**发音、中文释义、例句、例句发音、动词变位**
+包含 **6800+ 常用词**（按 **A1–C1 分级**），每个词都有**发音、中文释义、例句、例句发音、动词变位**
 
 [![下载](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bonorca/the-only-french-deck/releases/latest)&nbsp;&nbsp;
 [![AnkiWeb](https://img.shields.io/badge/AnkiWeb-%E5%8D%A1%E7%BB%84-235390?style=for-the-badge&logo=anki&logoColor=white)](https://ankiweb.net/shared/info/1773194732)&nbsp;&nbsp;
@@ -21,18 +21,20 @@
    - Wiktionary 的 [OpenSubtitles Top 20K](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/French/OpenSubtitles_Top_20K) 法语词频表：把变位、阴阳性、单复数等形式归并为原形后，按词频取前 5000 个
    - CLE 教材中 A1–B2 的单词
    - [FLELex](https://cental.uclouvain.be/cefrlex/flelex/) 分级词表中 A1–B1 的全部词，以及 B2 的常见词
-2. **筛词**：删去俚语、粗俗用语和过于口语化的词，以及专有名词、品牌、专业术语、冷僻物件、古雅的文学词等不太可能出现在 TCF 考试中的词，共删去约 900 个
+
+   此外还对照 Lonsdale 与 Le Bras 编的《A Frequency Dictionary of French》（Routledge，2009）的 5000 词词表查漏，补收了 80 多个漏掉的常用词
+2. **筛词**：删去俚语、粗俗用语和过于口语化的词，以及专有名词、品牌、专业术语、冷僻物件、古雅的文学词等不太可能出现在 TCF 考试中的词，共删去约 1100 个
 3. **分级**：参考 FLELex 的等级和 [Lexique 3](https://www.lexique.org/) 的词频给每个词定级，分成 A1–C1 五个子卡组：
 
    | 等级 | A1 | A2 | B1 | B2 | C1 |
    |---|---|---|---|---|---|
-   | 词数 | 812 | 1369 | 2210 | 2094 | 463 |
+   | 词数 | 811 | 1344 | 2220 | 2014 | 440 |
 
-最终组成了目前的 6900+ 词汇。根据各个网站以及自己当年学习英语的经验，6900+ 词汇应付 B2 应绰绰有余。卡片释义刻意只放了常见释义，如果有遗漏欢迎提 issue。
+最终组成了目前的 6800+ 词汇。根据各个网站以及自己当年学习英语的经验，6800+ 词汇应付 B2 应绰绰有余。卡片释义刻意只放了常见释义，如果有遗漏欢迎提 issue。
 
 ### 音频
 
-卡组音频全部由 Google 的 Gemini 3.8 Flash TTS 生成，包括 1.2 万多个单词和词形发音，以及 1.28 万句例句发音。全部音频都经过多轮全库校对：用多个语音识别模型转写，再和卡上的文字、音标逐个比对；读错的重新生成，最终由人工试听。
+卡组音频全部由 Google 的 Gemini 3.8 Flash TTS 生成，包括 1.2 万个单词和词形发音，以及 1.27 万句例句发音。全部音频都经过多轮全库校对：用多个语音识别模型转写，再和卡上的文字、音标逐个比对；读错的重新生成，最终由人工试听。
 
 ## 下载与导入
 
