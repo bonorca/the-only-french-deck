@@ -21,8 +21,7 @@
    - Wiktionary 的 [OpenSubtitles Top 20K](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists/French/OpenSubtitles_Top_20K) 法语词频表：把变位、阴阳性、单复数等形式归并为原形后，按词频取前 5000 个
    - CLE 教材中 A1–B2 的单词
    - [FLELex](https://cental.uclouvain.be/cefrlex/flelex/) 分级词表中 A1–B1 的全部词，以及 B2 的常见词
-
-   此外还对照 Lonsdale 与 Le Bras 编的《A Frequency Dictionary of French》（Routledge，2009）的 5000 词词表查漏，补收了 80 多个漏掉的常用词
+   - 对照《A Frequency Dictionary of French》的 5000 词词表查漏，补收了 80 多个漏掉的常用词
 2. **筛词**：删去俚语、粗俗用语和过于口语化的词，以及专有名词、品牌、专业术语、冷僻物件、古雅的文学词等不太可能出现在 TCF 考试中的词，共删去约 1100 个
 3. **分级**：参考 FLELex 的等级和 [Lexique 3](https://www.lexique.org/) 的词频给每个词定级，分成 A1–C1 五个子卡组：
 
