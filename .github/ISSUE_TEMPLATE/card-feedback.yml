@@ -1,38 +1,48 @@
 name: 卡片反馈
-description: 某张卡的发音、释义、例句或阴阳性数有问题
+description: 卡片上的错误
 title: "[卡片反馈]:"
 body:
   - type: input
     id: word
     attributes:
       label: 单词
-      description: 卡片上的法语单词
-      placeholder: 例如 falloir
+      placeholder: 例如 plus
     validations:
       required: true
   - type: dropdown
-    id: kind
+    id: where
     attributes:
-      label: 问题类型
+      label: 问题出在哪里
       multiple: true
       options:
-        - 发音
-        - 释义
-        - 例句
+        - 单词发音（翻开卡片时自动播放的那个）
+        - 词形按钮的发音（阴性、复数、带冠词等小喇叭）
+        - 例句发音
+        - 音标
+        - 中文释义
+        - 例句或例句翻译
         - 阴阳性 / 单复数
+        - 动词变位
         - 其他
     validations:
       required: true
   - type: textarea
-    id: detail
+    id: now
     attributes:
-      label: 问题描述
-      description: 请写具体一点，最好附上正确的写法或读法
+      label: 现在是什么样
+      placeholder: 例如：fils 的单词发音读成了 /fil/
+    validations:
+      required: true
+  - type: textarea
+    id: should
+    attributes:
+      label: 应该是什么样
+      description: 你认为正确的写法或读法。有依据的话可以附上词典链接
+      placeholder: 例如：应该读 /fis/，结尾的 s 要发音
     validations:
       required: true
   - type: input
     id: version
     attributes:
       label: 卡组版本
-      description: 非必填
-      placeholder: "004"
+      placeholder: "007"
