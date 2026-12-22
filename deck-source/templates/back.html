@@ -44,7 +44,7 @@
 (function () {
   var a = document.getElementById("fb-link"), w = document.getElementById("fb-word");
   if (!a || !w) return;
-  var word = w.textContent.trim(), version = "007";
+  var word = w.textContent.trim(), version = "008";
   var title = "[卡片反馈]:" + word;
   a.href = "https://github.com/bonorca/the-only-french-deck/issues/new?template=card-feedback.yml&title=" + encodeURIComponent(title) +
            "&word=" + encodeURIComponent(word) + "&version=" + encodeURIComponent(version);
