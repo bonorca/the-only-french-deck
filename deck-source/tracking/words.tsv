@@ -161,7 +161,6 @@ agriculteur	agriculteur	/aɡʁikyltœʁ/	CECR::A2 n
 agriculture	l'agriculture	/aɡʁikyltyʁ/	CECR::B1 n
 agréable	agréable	/aɡʁeabl/	adj CECR::A2
 agréer	agréer	/aɡʁee/	CECR::B1 v
-ah	ah	/a/	CECR::A1 int
 ah bon	ah bon	/a bɔ̃/	CECR::A1 int
 aide	l'aide	/ɛd/	CECR::A2 n
 aide-soignant	aide-soignant	/ɛdswaɲɑ̃/	CECR::B1 n
@@ -317,7 +316,7 @@ anxieux	anxieux	/ɑ̃ksjø/	adj CECR::B2
 anxiété	l'anxiété	/ɑ̃ksjete/	CECR::B1 n
 anéanti	anéanti	/aneɑ̃ti/	adj CECR::C1
 anéantir	anéantir	/aneɑ̃tiʁ/	CECR::C1 v
-août	août	/u/	CECR::A1 n
+août	août	/ut/	CECR::A1 n
 apaiser	apaiser	/apɛze/	CECR::B2 v
 apercevoir	apercevoir	/apɛʁsəvwaʁ/	CECR::B1 v
 apocalypse	l'apocalypse	/apɔkalips/	CECR::C1 n
@@ -587,7 +586,6 @@ bagarre	la bagarre	/baɡaʁ/	CECR::B1 n
 bagnole	la bagnole	/baɲɔl/	CECR::B1 n
 bague	la bague	/baɡ/	CECR::A2 n
 baguette	la baguette	/baɡɛt/	CECR::A1 n
-bah	bah	/ba/	CECR::B1 int
 baigner	baigner	/bɛɲe/	CECR::A2 v
 baignoire	la baignoire	/bɛɲwaʁ/	CECR::A2 n
 bail	le bail	/baj/	CECR::B1 n
@@ -663,7 +661,6 @@ belle-famille	la belle-famille	/bɛlfamij/	CECR::B1 n
 belle-fille	la belle-fille	/bɛlfij/	CECR::B1 n
 belle-mère	la belle-mère	/bɛlmɛʁ/	CECR::A2 n
 belle-sœur	la belle-sœur	/bɛlsœʁ/	CECR::A2 n
-ben	ben	/bɛ̃/	CECR::A2 int
 berge	la berge	/bɛʁʒ/	CECR::B2 n
 berger	berger	/bɛʁʒe/	CECR::B1 n
 besoin	le besoin	/bəzwɛ̃/	CECR::A1 n
@@ -716,7 +713,6 @@ blouson	le blouson	/bluzɔ̃/	CECR::A2 n
 blâme	le blâme	/blam/	CECR::C1 n
 blâmer	blâmer	/blame/	CECR::B2 v
 blé	le blé	/ble/	CECR::B1 n
-bof	bof	/bɔf/	CECR::A2 int
 boire	boire	/bwaʁ/	CECR::A1 v
 bois	le bois	/bwa/	CECR::A2 n
 boisson	la boisson	/bwasɔ̃/	CECR::A1 n
@@ -1126,7 +1122,6 @@ chronique	chronique	/kʁɔnik/	adj CECR::B2 n
 chronologie	la chronologie	/kʁɔnɔlɔʒi/	CECR::B2 n
 chrétien	chrétien	/kʁetjɛ̃/	adj CECR::B2 n
 chuchoter	chuchoter	/ʃyʃɔte/	CECR::B2 v
-chut	chut	/ʃyt/	CECR::A2 int
 chute	la chute	/ʃyt/	CECR::B1 n
 chuter	chuter	/ʃyte/	CECR::B2 v
 châtain	châtain	/ʃatɛ̃/	adj CECR::A2
@@ -2206,7 +2201,6 @@ effort	l'effort	/efɔʁ/	CECR::A2 n
 effrayant	effrayant	/efʁɛjɑ̃/	adj CECR::B1
 effrayer	effrayer	/efʁeje/	CECR::B2 v
 effroyable	effroyable	/efʁwajabl/	adj CECR::C1
-eh	eh	/e/	CECR::A1 int
 elle	elle	/ɛl/	CECR::A1 pro
 email	l'email	/imɛl/	CECR::A1 n
 emballage	l'emballage	/ɑ̃balaʒ/	CECR::B1 n
@@ -2515,7 +2509,7 @@ faire	faire	/fɛʁ/	CECR::A1 v
 faire semblant	faire semblant	/fɛʁ sɑ̃blɑ̃/	CECR::B1 v
 faire-part	le faire-part	/fɛʁpaʁ/	CECR::B2 n
 faisable	faisable	/fəzabl/	adj CECR::B1
-fait	le fait	/fɛ/	CECR::B1 n
+fait	le fait	/fɛ(t)/	CECR::B1 n
 falaise	la falaise	/falɛz/	CECR::B1 n
 falloir	falloir	/falwaʁ/	CECR::A1 v
 falsifier	falsifier	/falsifje/	CECR::B2 v
@@ -2979,7 +2973,6 @@ hauteur	la hauteur	/otœʁ/	CECR::B1 n
 haïr	haïr	/aiʁ/	CECR::B1 v
 hebdomadaire	hebdomadaire	/ɛbdɔmadɛʁ/	adj CECR::B1 n
 hectare	l'hectare	/ɛktaʁ/	CECR::B2 n
-hein	hein	/ɛ̃/	CECR::A2 int
 herbe	l'herbe	/ɛʁb/	CECR::A2 n
 heure	l'heure	/œʁ/	CECR::A1 n
 heureusement	heureusement	/œʁøzmɑ̃/	adv CECR::A2
@@ -3008,7 +3001,6 @@ honoraires	les honoraires	/ɔnɔʁɛʁ/	CECR::B2 n
 honorer	honorer	/ɔnɔʁe/	CECR::B2 v
 honte	la honte	/ɔ̃t/	CECR::B1 n
 honteux	honteux	/ɔ̃tø/	adj CECR::B2
-hop	hop	/ɔp/	CECR::B1 int
 horaire	horaire	/ɔʁɛʁ/	adj CECR::A2 n
 horizon	l'horizon	/ɔʁizɔ̃/	CECR::B1 n
 horizontal	horizontal	/ɔʁizɔ̃tal/	adj CECR::B1
@@ -3050,7 +3042,6 @@ hypocrite	hypocrite	/ipɔkʁit/	adj CECR::B2 n
 hypothèse	l'hypothèse	/ipɔtɛz/	CECR::B2 n
 hystérique	hystérique	/isteʁik/	adj CECR::B2
 hâte	la hâte	/at/	CECR::B1 n
-hé	hé	/e/	CECR::A2 int
 héberger	héberger	/ebɛʁʒe/	CECR::B1 v
 hélas	hélas	/elas/	CECR::B1 int
 hélicoptère	l'hélicoptère	/elikɔptɛʁ/	CECR::A2 n
@@ -3433,7 +3424,6 @@ jeu	le jeu	/ʒø/	CECR::A1 n
 jeudi	le jeudi	/ʒødi/	CECR::A1 n
 jeune	jeune	/ʒœn/	adj CECR::A1 n
 jeunesse	la jeunesse	/ʒœnɛs/	CECR::B1 n
-job	le job	/dʒɔb/	CECR::B1 n
 jogging	le jogging	/dʒɔɡiŋ/	CECR::A2 n
 joie	la joie	/ʒwa/	CECR::A2 n
 joindre	joindre	/ʒwɛ̃dʁ/	CECR::B1 v
@@ -3473,7 +3463,6 @@ justice	la justice	/ʒystis/	CECR::B1 n
 justificatif	justificatif	/ʒystifikatif/	adj CECR::B1 n
 justifier	justifier	/ʒystifje/	CECR::B1 v
 juvénile	juvénile	/ʒyvenil/	adj CECR::C1
-ketchup	le ketchup	/kɛtʃœp/	CECR::A2 n
 kilo	le kilo	/kilo/	CECR::A1 n
 kilomètre	le kilomètre	/kilɔmɛtʁ/	CECR::A1 n
 kiosque	le kiosque	/kjɔsk/	CECR::B1 n
@@ -3586,7 +3575,6 @@ longer	longer	/lɔ̃ʒe/	CECR::B2 v
 longtemps	longtemps	/lɔ̃tɑ̃/	adv CECR::A1
 longuement	longuement	/lɔ̃ɡmɑ̃/	adv CECR::B1
 longueur	la longueur	/lɔ̃ɡœʁ/	CECR::B1 n
-look	le look	/luk/	CECR::B1 n
 lors de	lors de	/lɔʁ də/	CECR::B1 prep
 lorsque	lorsque	/lɔʁskə/	CECR::B1 conj
 lot	le lot	/lo/	CECR::B2 n
@@ -3774,7 +3762,6 @@ maîtriser	maîtriser	/mɛtʁize/	CECR::B1 v
 maïs	le maïs	/mais/	CECR::B1 n
 me	me	/mə/	CECR::A1 pro
 mec	le mec	/mɛk/	CECR::A2 n
-meeting	le meeting	/mitiŋ/	CECR::B2 n
 meilleur	meilleur	/mɛjœʁ/	adj CECR::A1
 membre	le membre	/mɑ̃bʁ/	CECR::A2 n
 menace	la menace	/mənas/	CECR::B1 n
@@ -4182,7 +4169,6 @@ offre	l'offre	/ɔfʁ/	CECR::B1 n
 offrir	offrir	/ɔfʁiʁ/	CECR::A1 v
 offusqué	offusqué	/ɔfyske/	adj CECR::C1
 OGM	l'OGM	/o ʒe ɛm/	abbr CECR::B2 n
-oh	oh	/o/	CECR::A1 int
 oie	l'oie	/wa/	CECR::B2 n
 oignon	l'oignon	/ɔɲɔ̃/	CECR::A2 n
 oiseau	l'oiseau	/wazo/	CECR::A1 n
@@ -4254,7 +4240,6 @@ ouais	ouais	/wɛ/	adv CECR::A2
 oubli	l'oubli	/ubli/	CECR::B2 n
 oublier	oublier	/ublije/	CECR::A1 v
 ouest	ouest	/wɛst/	adj CECR::A1 n
-ouf	ouf	/uf/	adj CECR::A2 int
 oui	oui	/wi/	adv CECR::A1
 ouragan	l'ouragan	/uʁaɡɑ̃/	CECR::B2 n
 ours	ours	/uʁs/	CECR::A2 n
@@ -4714,7 +4699,6 @@ presque	presque	/pʁɛsk/	adv CECR::A2
 presse	la presse	/pʁɛs/	CECR::B1 n
 pressentiment	le pressentiment	/pʁesɑ̃timɑ̃/	CECR::B2 n
 presser	presser	/pʁɛse/	CECR::B1 v
-pressing	le pressing	/pʁɛsiŋ/	CECR::B1 n
 pression	la pression	/pʁɛsjɔ̃/	CECR::B1 n
 pressé	pressé	/pʁɛse/	adj CECR::A2
 prestige	le prestige	/pʁɛstiʒ/	CECR::B2 n
@@ -5904,7 +5888,6 @@ stratégie	la stratégie	/stʁateʒi/	CECR::B2 n
 stratégique	stratégique	/stʁateʒik/	adj CECR::B2
 stress	le stress	/stʁɛs/	CECR::A2 n
 stressé	stressé	/stʁɛse/	adj CECR::A2
-stretching	le stretching	/stʁɛtʃiŋ/	CECR::B1 n
 strict	strict	/stʁikt/	adj CECR::B1
 strictement	strictement	/stʁiktəmɑ̃/	adv CECR::B2
 structure	la structure	/stʁyktyʁ/	CECR::B1 n
@@ -6579,7 +6562,6 @@ wagon	le wagon	/vaɡɔ̃/	CECR::B1 n
 Web	le Web	/wɛb/	CECR::A2 n
 week-end	le week-end	/wikɛnd/	CECR::A1 n
 western	le western	/wɛstɛʁn/	CECR::B1 n
-whisky	le whisky	/wiski/	CECR::A2 n
 wifi	le wifi	/wifi/	CECR::A2 n
 y	y	/i/	CECR::A1 pro
 yaourt	le yaourt	/jauʁt/	CECR::A1 n
