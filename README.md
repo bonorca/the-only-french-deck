@@ -3,7 +3,7 @@
 # 你唯一需要的 TCF 法语卡组
 
 虽然标题是 TCF，但这其实是一个内容丰富的通用 Anki 法语词汇卡组<br>
-包含 **6800+ 常用词**（按 **A1–C1 分级**），每个词都有**发音、中文释义、例句、例句发音、动词变位**
+包含 **约 6800 个常用词**（按 **A1–C1 分级**），每个词都有**发音、中文释义、例句、例句发音、动词变位**
 
 [![下载](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bonorca/the-only-french-deck/releases/latest)&nbsp;&nbsp;
 [![AnkiWeb](https://img.shields.io/badge/AnkiWeb-%E5%8D%A1%E7%BB%84-235390?style=for-the-badge&logo=anki&logoColor=white)](https://ankiweb.net/shared/info/1773194732)&nbsp;&nbsp;
@@ -32,7 +32,7 @@
    |---|---|---|---|---|---|
    | 词数 | 808 | 1336 | 2205 | 2006 | 440 |
 
-最终组成了目前的 6800+ 词汇。根据各个网站以及自己当年学习英语的经验，6800+ 词汇应付 B2 应绰绰有余。卡片释义刻意只放了常见释义，如果有遗漏欢迎提 issue。
+最终组成了目前约 6800 个词汇。根据各个网站以及自己当年学习英语的经验，约 6800 个词汇应付 B2 应绰绰有余。卡片释义刻意只放了常见释义，如果有遗漏欢迎提 issue。
 
 ### 音频
 ~卡组音频由 Google 的 Chirp3 HD 生成~ \
